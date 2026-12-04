@@ -6,10 +6,51 @@
       "text": "We are pleased to announce that the company will adopt a flexible working schedule beginning October 1. Under the new policy, employees may commence their workday at any time between 7:00 a.m. and 10:00 a.m., provided that they complete eight hours of work. Staff who wish to take part must obtain written approval from their supervisor by September 20.\n\nPlease note that all employees are still required to attend the weekly team meeting on Monday at 10:30 a.m. Those who fail to comply with this rule may lose the right to use flexible hours. Questions should be directed to the Human Resources office.",
       "sum": "Công ty áp dụng giờ làm linh hoạt từ 1/10; nhân viên phải xin duyệt trước 20/9 và vẫn phải dự họp tuần vào thứ Hai.",
       "q": [
-        { "t": "What is the purpose of the memo?", "o": ["To announce a change in working hours", "To invite staff to a weekly meeting", "To ask for volunteers for a project", "To report last quarter's results"], "a": 0, "why": "Câu đầu: “pleased to announce… flexible working schedule” → thông báo thay đổi giờ làm." },
-        { "t": "By when must employees receive permission to join the program?", "o": ["September 20", "September 3", "October 1", "Next Monday"], "a": 0, "why": "“obtain written approval from their supervisor by September 20”." },
-        { "t": "The word “commence” in paragraph 1, line 3, is closest in meaning to", "o": ["begin", "finish", "cancel", "delay"], "a": 0, "why": "commence = bắt đầu (begin).", "w": "commence" },
-        { "t": "What is indicated about the weekly team meeting?", "o": ["All employees must still attend it.", "It is now optional.", "It will be held earlier.", "It will take place once a month."], "a": 0, "why": "“all employees are still required to attend the weekly team meeting”." }
+        {
+          "t": "What is the purpose of the memo?",
+          "o": [
+            "To announce a change in working hours",
+            "To invite staff to a weekly meeting",
+            "To ask for volunteers for a project",
+            "To report last quarter's results"
+          ],
+          "a": 0,
+          "why": "Câu đầu: “pleased to announce… flexible working schedule” → thông báo thay đổi giờ làm."
+        },
+        {
+          "t": "By when must employees receive permission to join the program?",
+          "o": [
+            "September 20",
+            "September 3",
+            "October 1",
+            "Next Monday"
+          ],
+          "a": 0,
+          "why": "“obtain written approval from their supervisor by September 20”."
+        },
+        {
+          "t": "The word “commence” in paragraph 1, line 3, is closest in meaning to",
+          "o": [
+            "begin",
+            "finish",
+            "cancel",
+            "delay"
+          ],
+          "a": 0,
+          "why": "commence = bắt đầu (begin).",
+          "w": "commence"
+        },
+        {
+          "t": "What is indicated about the weekly team meeting?",
+          "o": [
+            "All employees must still attend it.",
+            "It is now optional.",
+            "It will be held earlier.",
+            "It will take place once a month."
+          ],
+          "a": 0,
+          "why": "“all employees are still required to attend the weekly team meeting”."
+        }
       ]
     },
     {
@@ -18,10 +59,51 @@
       "text": "The underground parking garage at Delta Tower will be closed from Saturday, June 8, to Monday, June 10, so that workers can repair the ceiling. During this time, tenants will not have access to the garage.\n\nAn alternative parking area is available at the Riverside Lot, two blocks away, at no additional charge. Tenants should show their building ID card to the attendant. A free shuttle bus will run every fifteen minutes between the lot and the main entrance from 7:00 a.m. to 7:00 p.m.\n\nThe management apologizes for any inconvenience and thanks tenants for their cooperation. For further assistance, please contact the building office at extension 120.",
       "sum": "Hầm đỗ xe đóng cửa 8–10/6 để sửa trần; cư dân đỗ tạm ở bãi Riverside, miễn phí, có xe đưa đón.",
       "q": [
-        { "t": "Why will the garage be closed?", "o": ["Workers will repair the ceiling.", "The fee will be increased.", "An inspection is scheduled.", "The building will be painted."], "a": 0, "why": "“so that workers can repair the ceiling”." },
-        { "t": "What are tenants asked to do at the Riverside Lot?", "o": ["Show their building ID card", "Pay a daily fee", "Register online", "Call the building office"], "a": 0, "why": "“Tenants should show their building ID card to the attendant”." },
-        { "t": "The word “alternative” in paragraph 2, line 1, is closest in meaning to", "o": ["replacement", "private", "larger", "earlier"], "a": 0, "why": "alternative parking area = khu đỗ xe thay thế (replacement).", "w": "alternative" },
-        { "t": "What is NOT mentioned about the shuttle bus?", "o": ["The name of the driver", "How often it runs", "The hours of service", "That it is free"], "a": 0, "why": "Bài nêu tần suất (15 phút), giờ chạy (7a.m.–7p.m.), miễn phí; không nói tên tài xế." }
+        {
+          "t": "Why will the garage be closed?",
+          "o": [
+            "Workers will repair the ceiling.",
+            "The fee will be increased.",
+            "An inspection is scheduled.",
+            "The building will be painted."
+          ],
+          "a": 0,
+          "why": "“so that workers can repair the ceiling”."
+        },
+        {
+          "t": "What are tenants asked to do at the Riverside Lot?",
+          "o": [
+            "Show their building ID card",
+            "Pay a daily fee",
+            "Register online",
+            "Call the building office"
+          ],
+          "a": 0,
+          "why": "“Tenants should show their building ID card to the attendant”."
+        },
+        {
+          "t": "The word “alternative” in paragraph 2, line 1, is closest in meaning to",
+          "o": [
+            "replacement",
+            "private",
+            "larger",
+            "earlier"
+          ],
+          "a": 0,
+          "why": "alternative parking area = khu đỗ xe thay thế (replacement).",
+          "w": "alternative"
+        },
+        {
+          "t": "What is NOT mentioned about the shuttle bus?",
+          "o": [
+            "The name of the driver",
+            "How often it runs",
+            "The hours of service",
+            "That it is free"
+          ],
+          "a": 0,
+          "why": "Bài nêu tần suất (15 phút), giờ chạy (7a.m.–7p.m.), miễn phí; không nói tên tài xế."
+        }
       ]
     },
     {
@@ -30,10 +112,51 @@
       "text": "Brightline Electronics, a leading retailer with ten branches nationwide, is seeking an energetic sales associate for its Cedar Street branch.\n\nResponsibilities include assisting customers, handling cash and credit card payments, and keeping the display area tidy. The ideal candidate has at least one year of retail experience and good communication skills. Knowledge of consumer electronics is an advantage but not required.\n\nWe offer a competitive salary, a commission on every sale, and paid training. Interested applicants should submit a résumé and a cover letter to the personnel office by e-mail by April 30. Candidates selected for an interview will be contacted within two weeks.",
       "sum": "Brightline Electronics tuyển nhân viên bán hàng; cần ≥1 năm kinh nghiệm bán lẻ; nộp hồ sơ qua email trước 30/4.",
       "q": [
-        { "t": "What is being advertised?", "o": ["A job opening", "A new store", "A training course", "An electronics sale"], "a": 0, "why": "“is seeking an energetic sales associate” → tuyển dụng." },
-        { "t": "What is required of the candidate?", "o": ["At least one year of retail experience", "Knowledge of consumer electronics", "A university degree", "Experience as a manager"], "a": 0, "why": "“at least one year of retail experience”. Kiến thức điện tử chỉ là lợi thế (advantage), không bắt buộc." },
-        { "t": "The word “advantage” in paragraph 2, line 3, is closest in meaning to", "o": ["benefit", "obligation", "difficulty", "rule"], "a": 0, "why": "an advantage but not required = một lợi điểm (benefit), không bắt buộc.", "w": "advantage" },
-        { "t": "How should interested people apply?", "o": ["By sending documents by e-mail", "By visiting the Cedar Street branch", "By calling the personnel office", "By filling out a form in the store"], "a": 0, "why": "“submit a résumé and a cover letter … by e-mail by April 30”." }
+        {
+          "t": "What is being advertised?",
+          "o": [
+            "A job opening",
+            "A new store",
+            "A training course",
+            "An electronics sale"
+          ],
+          "a": 0,
+          "why": "“is seeking an energetic sales associate” → tuyển dụng."
+        },
+        {
+          "t": "What is required of the candidate?",
+          "o": [
+            "At least one year of retail experience",
+            "Knowledge of consumer electronics",
+            "A university degree",
+            "Experience as a manager"
+          ],
+          "a": 0,
+          "why": "“at least one year of retail experience”. Kiến thức điện tử chỉ là lợi thế (advantage), không bắt buộc."
+        },
+        {
+          "t": "The word “advantage” in paragraph 2, line 3, is closest in meaning to",
+          "o": [
+            "benefit",
+            "obligation",
+            "difficulty",
+            "rule"
+          ],
+          "a": 0,
+          "why": "an advantage but not required = một lợi điểm (benefit), không bắt buộc.",
+          "w": "advantage"
+        },
+        {
+          "t": "How should interested people apply?",
+          "o": [
+            "By sending documents by e-mail",
+            "By visiting the Cedar Street branch",
+            "By calling the personnel office",
+            "By filling out a form in the store"
+          ],
+          "a": 0,
+          "why": "“submit a résumé and a cover letter … by e-mail by April 30”."
+        }
       ]
     },
     {
@@ -42,10 +165,51 @@
       "text": "Harbor Foods, one of the region's largest food producers, announced on Tuesday that it will acquire Sunrise Bakery for $12 million. The deal, which is expected to be completed by the end of the year, will give Harbor Foods access to more than forty retail stores.\n\n“Consumer demand for fresh bread has risen steadily over the past three years,” said CEO Maria Gonzalez. “This acquisition will help us boost sales and reach new customers.”\n\nSunrise Bakery, founded in 1985, has struggled in recent months because of rising costs and a decline in customers. All of its 120 employees will keep their jobs, according to the company.",
       "sum": "Harbor Foods mua lại Sunrise Bakery với giá 12 triệu đô để tăng doanh số; toàn bộ 120 nhân viên được giữ việc.",
       "q": [
-        { "t": "What is the main topic of the article?", "o": ["Harbor Foods is buying another company.", "A bakery is closing down.", "A new store will open soon.", "Bread prices are rising."], "a": 0, "why": "“Harbor Foods … will acquire Sunrise Bakery”." },
-        { "t": "Why does Harbor Foods want to make the deal?", "o": ["To reach more customers", "To reduce its staff", "To lower its prices", "To close several stores"], "a": 0, "why": "“help us boost sales and reach new customers”." },
-        { "t": "The word “acquire” in paragraph 1, line 2, is closest in meaning to", "o": ["purchase", "sell", "rent", "close"], "a": 0, "why": "acquire = mua lại, thâu tóm (purchase).", "w": "acquire" },
-        { "t": "What is stated about Sunrise Bakery's employees?", "o": ["They will all keep their jobs.", "Some will be dismissed.", "They will move to a new city.", "Their salaries will double."], "a": 0, "why": "“All of its 120 employees will keep their jobs”." }
+        {
+          "t": "What is the main topic of the article?",
+          "o": [
+            "Harbor Foods is buying another company.",
+            "A bakery is closing down.",
+            "A new store will open soon.",
+            "Bread prices are rising."
+          ],
+          "a": 0,
+          "why": "“Harbor Foods … will acquire Sunrise Bakery”."
+        },
+        {
+          "t": "Why does Harbor Foods want to make the deal?",
+          "o": [
+            "To reach more customers",
+            "To reduce its staff",
+            "To lower its prices",
+            "To close several stores"
+          ],
+          "a": 0,
+          "why": "“help us boost sales and reach new customers”."
+        },
+        {
+          "t": "The word “acquire” in paragraph 1, line 2, is closest in meaning to",
+          "o": [
+            "purchase",
+            "sell",
+            "rent",
+            "close"
+          ],
+          "a": 0,
+          "why": "acquire = mua lại, thâu tóm (purchase).",
+          "w": "acquire"
+        },
+        {
+          "t": "What is stated about Sunrise Bakery's employees?",
+          "o": [
+            "They will all keep their jobs.",
+            "Some will be dismissed.",
+            "They will move to a new city.",
+            "Their salaries will double."
+          ],
+          "a": 0,
+          "why": "“All of its 120 employees will keep their jobs”."
+        }
       ]
     },
     {
@@ -54,10 +218,51 @@
       "text": "Dear Customer Service,\n\nOn May 2, I ordered ten replacement batteries for my company's delivery vans. The package arrived five days later than promised, and when I opened it, I found that three of the batteries were defective. Because two of my vans cannot be used, I would like a refund for the damaged items as soon as possible.\n\nI have attached photographs of the batteries and a copy of the invoice. Please let me know whether you would prefer to collect the items or have me return them by mail.\n\nSincerely,\nDaniel Kim\nKim Transport Co.",
       "sum": "Ông Kim khiếu nại: hàng đến trễ 5 ngày, 3/10 bình ắc quy bị lỗi, yêu cầu hoàn tiền; đã đính kèm ảnh và hóa đơn.",
       "q": [
-        { "t": "Why did Mr. Kim write the e-mail?", "o": ["To request a refund", "To place a new order", "To ask for a catalog", "To cancel a contract"], "a": 0, "why": "“I would like a refund for the damaged items”." },
-        { "t": "Which problem is NOT mentioned in the e-mail?", "o": ["Wrong batteries were sent.", "The delivery was late.", "Some items were defective.", "Two vans cannot be used."], "a": 0, "why": "Bài nêu giao trễ, pin lỗi và hai xe không dùng được; không nói giao sai loại pin." },
-        { "t": "What did Mr. Kim attach to the e-mail?", "o": ["Photographs and an invoice", "A shipping label", "A credit card number", "A signed contract"], "a": 0, "why": "“attached photographs of the batteries and a copy of the invoice”." },
-        { "t": "The word “collect” in paragraph 2, line 2, is closest in meaning to", "o": ["pick up", "count", "repair", "exchange"], "a": 0, "why": "collect the items = đến lấy hàng về (pick up).", "w": "collect" }
+        {
+          "t": "Why did Mr. Kim write the e-mail?",
+          "o": [
+            "To request a refund",
+            "To place a new order",
+            "To ask for a catalog",
+            "To cancel a contract"
+          ],
+          "a": 0,
+          "why": "“I would like a refund for the damaged items”."
+        },
+        {
+          "t": "Which problem is NOT mentioned in the e-mail?",
+          "o": [
+            "Wrong batteries were sent.",
+            "The delivery was late.",
+            "Some items were defective.",
+            "Two vans cannot be used."
+          ],
+          "a": 0,
+          "why": "Bài nêu giao trễ, pin lỗi và hai xe không dùng được; không nói giao sai loại pin."
+        },
+        {
+          "t": "What did Mr. Kim attach to the e-mail?",
+          "o": [
+            "Photographs and an invoice",
+            "A shipping label",
+            "A credit card number",
+            "A signed contract"
+          ],
+          "a": 0,
+          "why": "“attached photographs of the batteries and a copy of the invoice”."
+        },
+        {
+          "t": "The word “collect” in paragraph 2, line 2, is closest in meaning to",
+          "o": [
+            "pick up",
+            "count",
+            "repair",
+            "exchange"
+          ],
+          "a": 0,
+          "why": "collect the items = đến lấy hàng về (pick up).",
+          "w": "collect"
+        }
       ]
     },
     {
@@ -66,10 +271,51 @@
       "text": "9:00 a.m.  Registration and welcome coffee\n9:30 a.m.  Opening remarks — Mr. Paul Reed, Director of Operations\n10:00 a.m.  Session 1: Handling Difficult Customers — Ms. Ana Silva\n11:30 a.m.  Session 2: Using Data to Improve Service — Mr. Ken Ito\n1:00 p.m.  Lunch (provided for all participants)\n2:00 p.m.  Group discussion and closing\n\nParticipants must register by November 1 on the workshop Web site. The fee is $80 for members and $120 for non-members. The fee covers lunch and all materials. Because seating is limited, registrations will be accepted on a first-come, first-served basis.",
       "sum": "Hội thảo dịch vụ khách hàng ngày 14/11: đăng ký trước 1/11; phí 80$ (hội viên) / 120$ (không phải hội viên), gồm bữa trưa và tài liệu.",
       "q": [
-        { "t": "What time does the first session begin?", "o": ["10:00 a.m.", "9:00 a.m.", "9:30 a.m.", "11:30 a.m."], "a": 0, "why": "“10:00 a.m. Session 1”." },
-        { "t": "How much will a non-member pay to attend?", "o": ["$120", "$80", "$200", "Nothing"], "a": 0, "why": "“$120 for non-members”." },
-        { "t": "What is included in the fee?", "o": ["Lunch and materials", "A hotel room", "Transportation", "A membership card"], "a": 0, "why": "“The fee covers lunch and all materials”." },
-        { "t": "The word “covers” in paragraph 2, line 2, is closest in meaning to", "o": ["includes", "hides", "protects", "repairs"], "a": 0, "why": "The fee covers lunch = phí đã bao gồm bữa trưa (includes).", "w": "cover" }
+        {
+          "t": "What time does the first session begin?",
+          "o": [
+            "10:00 a.m.",
+            "9:00 a.m.",
+            "9:30 a.m.",
+            "11:30 a.m."
+          ],
+          "a": 0,
+          "why": "“10:00 a.m. Session 1”."
+        },
+        {
+          "t": "How much will a non-member pay to attend?",
+          "o": [
+            "$120",
+            "$80",
+            "$200",
+            "Nothing"
+          ],
+          "a": 0,
+          "why": "“$120 for non-members”."
+        },
+        {
+          "t": "What is included in the fee?",
+          "o": [
+            "Lunch and materials",
+            "A hotel room",
+            "Transportation",
+            "A membership card"
+          ],
+          "a": 0,
+          "why": "“The fee covers lunch and all materials”."
+        },
+        {
+          "t": "The word “covers” in paragraph 2, line 2, is closest in meaning to",
+          "o": [
+            "includes",
+            "hides",
+            "protects",
+            "repairs"
+          ],
+          "a": 0,
+          "why": "The fee covers lunch = phí đã bao gồm bữa trưa (includes).",
+          "w": "cover"
+        }
       ]
     },
     {
@@ -78,9 +324,40 @@
       "text": "Emma Wu [2:05 p.m.]: Hi Tom, did the new printers arrive?\nTom Reyes [2:07 p.m.]: Only half of them. The supplier says the rest will arrive tomorrow morning.\nEmma Wu [2:08 p.m.]: That's a problem. The training for the sales team is scheduled for tomorrow at 10.\nTom Reyes [2:10 p.m.]: Should I ask them to send the remaining printers by courier today?\nEmma Wu [2:11 p.m.]: Yes, please arrange that. If they can't, we'll have to postpone the training until Friday.\nTom Reyes [2:15 p.m.]: Understood. I'll confirm with them and let you know within the hour.",
       "sum": "Mới có một nửa số máy in về; Emma nhờ Tom thu xếp gửi chuyển phát nhanh trong hôm nay, nếu không sẽ hoãn buổi đào tạo đến thứ Sáu.",
       "q": [
-        { "t": "What problem do the writers discuss?", "o": ["Part of an order has not arrived.", "A printer is broken.", "A training session was canceled.", "The supplier raised its prices."], "a": 0, "why": "“Only half of them [arrived]”." },
-        { "t": "At 2:11 p.m., what does Ms. Wu mean when she writes, “Yes, please arrange that”?", "o": ["She wants Mr. Reyes to organize a same-day delivery.", "She wants the printers to be returned.", "She wants to reschedule the training.", "She wants a meeting with the supplier."], "a": 0, "why": "“that” = gửi số máy in còn lại bằng chuyển phát trong hôm nay; arrange = thu xếp, tổ chức.", "w": "arrange" },
-        { "t": "What will happen if the printers cannot be delivered today?", "o": ["The training will be postponed.", "The order will be canceled.", "The sales team will work overtime.", "Ms. Wu will pick them up."], "a": 0, "why": "“we'll have to postpone the training until Friday”." }
+        {
+          "t": "What problem do the writers discuss?",
+          "o": [
+            "Part of an order has not arrived.",
+            "A printer is broken.",
+            "A training session was canceled.",
+            "The supplier raised its prices."
+          ],
+          "a": 0,
+          "why": "“Only half of them [arrived]”."
+        },
+        {
+          "t": "At 2:11 p.m., what does Ms. Wu mean when she writes, “Yes, please arrange that”?",
+          "o": [
+            "She wants Mr. Reyes to organize a same-day delivery.",
+            "She wants the printers to be returned.",
+            "She wants to reschedule the training.",
+            "She wants a meeting with the supplier."
+          ],
+          "a": 0,
+          "why": "“that” = gửi số máy in còn lại bằng chuyển phát trong hôm nay; arrange = thu xếp, tổ chức.",
+          "w": "arrange"
+        },
+        {
+          "t": "What will happen if the printers cannot be delivered today?",
+          "o": [
+            "The training will be postponed.",
+            "The order will be canceled.",
+            "The sales team will work overtime.",
+            "Ms. Wu will pick them up."
+          ],
+          "a": 0,
+          "why": "“we'll have to postpone the training until Friday”."
+        }
       ]
     },
     {
@@ -89,10 +366,51 @@
       "text": "The city council voted 7 to 2 on Monday to approve a plan to construct a new public library in the Eastside district. Construction will begin in March and is expected to be completed within eighteen months.\n\nThe project has a budget of $9.5 million, most of which will come from a government grant. The remainder will be raised through donations from local businesses.\n\nThe new library will feature a children's reading room, a computer lab, and a meeting hall that can accommodate up to 200 people. Mayor Linda Foster said the building would “serve residents for generations.” Opponents argued that the money would be better spent on road repairs.",
       "sum": "Hội đồng thành phố duyệt xây thư viện mới ở Eastside, ngân sách 9,5 triệu đô, phần lớn từ trợ cấp chính phủ; có người phản đối vì muốn sửa đường.",
       "q": [
-        { "t": "What was decided on Monday?", "o": ["To build a new library", "To repair local roads", "To raise taxes", "To close the old library"], "a": 0, "why": "“voted 7 to 2 … to approve a plan to construct a new public library”." },
-        { "t": "How will most of the cost be paid?", "o": ["By a government grant", "By donations from businesses", "By increasing library fees", "By selling city property"], "a": 0, "why": "“most of which will come from a government grant”; phần còn lại mới từ quyên góp." },
-        { "t": "The word “accommodate” in paragraph 3, line 2, is closest in meaning to", "o": ["hold", "invite", "employ", "adjust"], "a": 0, "why": "a meeting hall that can accommodate up to 200 people = sức chứa 200 người (hold).", "w": "accommodate" },
-        { "t": "What did opponents of the plan say?", "o": ["The money should be used for roads.", "The library would be too small.", "The location was unsuitable.", "The construction would take too long."], "a": 0, "why": "“the money would be better spent on road repairs”." }
+        {
+          "t": "What was decided on Monday?",
+          "o": [
+            "To build a new library",
+            "To repair local roads",
+            "To raise taxes",
+            "To close the old library"
+          ],
+          "a": 0,
+          "why": "“voted 7 to 2 … to approve a plan to construct a new public library”."
+        },
+        {
+          "t": "How will most of the cost be paid?",
+          "o": [
+            "By a government grant",
+            "By donations from businesses",
+            "By increasing library fees",
+            "By selling city property"
+          ],
+          "a": 0,
+          "why": "“most of which will come from a government grant”; phần còn lại mới từ quyên góp."
+        },
+        {
+          "t": "The word “accommodate” in paragraph 3, line 2, is closest in meaning to",
+          "o": [
+            "hold",
+            "invite",
+            "employ",
+            "adjust"
+          ],
+          "a": 0,
+          "why": "a meeting hall that can accommodate up to 200 people = sức chứa 200 người (hold).",
+          "w": "accommodate"
+        },
+        {
+          "t": "What did opponents of the plan say?",
+          "o": [
+            "The money should be used for roads.",
+            "The library would be too small.",
+            "The location was unsuitable.",
+            "The construction would take too long."
+          ],
+          "a": 0,
+          "why": "“the money would be better spent on road repairs”."
+        }
       ]
     },
     {
@@ -101,10 +419,51 @@
       "text": "Dear Ms. Adams,\n\nThank you for choosing the Seaview Hotel. We confirm your reservation for a double room from August 12 to August 15. The rate is $140 per night, including breakfast. A deposit of $140 has been charged to your credit card and will be deducted from the final bill.\n\nIf you need to cancel, please notify us at least 48 hours before your arrival to receive a full refund of the deposit. Late cancellations will result in the loss of the deposit. Check-in begins at 2:00 p.m.\n\nWe assure you that our staff will do everything possible to make your stay pleasant.",
       "sum": "Khách sạn xác nhận đặt phòng 12–15/8, 140$/đêm gồm bữa sáng; đã thu cọc 140$; hủy trước 48 giờ để được hoàn cọc.",
       "q": [
-        { "t": "What is the purpose of the e-mail?", "o": ["To confirm a hotel booking", "To advertise a special offer", "To apologize for a mistake", "To request a payment"], "a": 0, "why": "“We confirm your reservation for a double room”." },
-        { "t": "What is included in the room rate?", "o": ["Breakfast", "Airport transportation", "Parking", "Internet access"], "a": 0, "why": "“$140 per night, including breakfast”." },
-        { "t": "How can Ms. Adams get her deposit back if she cancels?", "o": ["By notifying the hotel 48 hours before arrival", "By calling after check-in", "By booking another stay", "By paying a cancellation fee"], "a": 0, "why": "“notify us at least 48 hours before your arrival to receive a full refund of the deposit”." },
-        { "t": "The word “deducted” in paragraph 1, line 4, is closest in meaning to", "o": ["subtracted", "added", "borrowed", "returned"], "a": 0, "why": "will be deducted from the final bill = bị trừ khỏi hóa đơn cuối (subtracted).", "w": "deduct" }
+        {
+          "t": "What is the purpose of the e-mail?",
+          "o": [
+            "To confirm a hotel booking",
+            "To advertise a special offer",
+            "To apologize for a mistake",
+            "To request a payment"
+          ],
+          "a": 0,
+          "why": "“We confirm your reservation for a double room”."
+        },
+        {
+          "t": "What is included in the room rate?",
+          "o": [
+            "Breakfast",
+            "Airport transportation",
+            "Parking",
+            "Internet access"
+          ],
+          "a": 0,
+          "why": "“$140 per night, including breakfast”."
+        },
+        {
+          "t": "How can Ms. Adams get her deposit back if she cancels?",
+          "o": [
+            "By notifying the hotel 48 hours before arrival",
+            "By calling after check-in",
+            "By booking another stay",
+            "By paying a cancellation fee"
+          ],
+          "a": 0,
+          "why": "“notify us at least 48 hours before your arrival to receive a full refund of the deposit”."
+        },
+        {
+          "t": "The word “deducted” in paragraph 1, line 4, is closest in meaning to",
+          "o": [
+            "subtracted",
+            "added",
+            "borrowed",
+            "returned"
+          ],
+          "a": 0,
+          "why": "will be deducted from the final bill = bị trừ khỏi hóa đơn cuối (subtracted).",
+          "w": "deduct"
+        }
       ]
     },
     {
@@ -113,10 +472,851 @@
       "text": "Dear Ms. Park,\n\nWe are writing to inform you that your consignment of 200 sewing machines (Bill of Lading No. 8832) arrived at Busan Port this morning. The cargo is currently held at customs and will be released once the import documents have been cleared.\n\nTo avoid storage charges, please send us the signed customs declaration form by Thursday. After clearance, we will deliver the container to your warehouse within two business days. Carriage is included in the price quoted in our contract, but import tax must be paid by the consignee.\n\nPlease call us if you have any questions.\n\nOceanic Freight",
       "sum": "Lô hàng 200 máy may đã đến cảng Busan, đang chờ thông quan; bà Park cần gửi tờ khai hải quan trước thứ Năm; thuế nhập khẩu do bên nhận hàng trả.",
       "q": [
-        { "t": "What is the purpose of the e-mail?", "o": ["To report the arrival of a shipment and request a document", "To quote a price for shipping", "To cancel a delivery", "To ask for payment of storage fees"], "a": 0, "why": "Thông báo hàng đã đến cảng và yêu cầu gửi tờ khai hải quan." },
-        { "t": "What must Ms. Park do by Thursday?", "o": ["Send a signed customs declaration form", "Visit the port", "Pay the import tax", "Sign a new contract"], "a": 0, "why": "“please send us the signed customs declaration form by Thursday”." },
-        { "t": "Who must pay the import tax?", "o": ["Ms. Park's company", "Oceanic Freight", "The port authority", "The supplier"], "a": 0, "why": "“import tax must be paid by the consignee” — consignee = người nhận hàng, tức công ty bà Park.", "w": "consignee" },
-        { "t": "The word “cargo” in paragraph 1, line 2, is closest in meaning to", "o": ["goods", "passengers", "route", "vessel"], "a": 0, "why": "cargo = hàng hóa vận chuyển (goods).", "w": "cargo" }
+        {
+          "t": "What is the purpose of the e-mail?",
+          "o": [
+            "To report the arrival of a shipment and request a document",
+            "To quote a price for shipping",
+            "To cancel a delivery",
+            "To ask for payment of storage fees"
+          ],
+          "a": 0,
+          "why": "Thông báo hàng đã đến cảng và yêu cầu gửi tờ khai hải quan."
+        },
+        {
+          "t": "What must Ms. Park do by Thursday?",
+          "o": [
+            "Send a signed customs declaration form",
+            "Visit the port",
+            "Pay the import tax",
+            "Sign a new contract"
+          ],
+          "a": 0,
+          "why": "“please send us the signed customs declaration form by Thursday”."
+        },
+        {
+          "t": "Who must pay the import tax?",
+          "o": [
+            "Ms. Park's company",
+            "Oceanic Freight",
+            "The port authority",
+            "The supplier"
+          ],
+          "a": 0,
+          "why": "“import tax must be paid by the consignee” — consignee = người nhận hàng, tức công ty bà Park.",
+          "w": "consignee"
+        },
+        {
+          "t": "The word “cargo” in paragraph 1, line 2, is closest in meaning to",
+          "o": [
+            "goods",
+            "passengers",
+            "route",
+            "vessel"
+          ],
+          "a": 0,
+          "why": "cargo = hàng hóa vận chuyển (goods).",
+          "w": "cargo"
+        }
+      ]
+    },
+    {
+      "kind": "Article",
+      "head": "Bella Cucina Opens Downtown",
+      "text": "Bella Cucina, a family-run Italian restaurant, opened its doors on Main Street last Friday. The owners, Marco and Elena Rossi, hope to attract office workers during the lunch hour with a menu of fresh pasta and salads priced under $12.\n\nIn addition to regular service, the restaurant can cater events of up to fifty guests. Customers who book a table online before the end of the month will receive a free dessert.\n\nThe restaurant is open Tuesday through Sunday, from 11:30 a.m. to 10:00 p.m. It is closed on Mondays.",
+      "sum": "Nhà hàng Ý Bella Cucina khai trương ở Main Street, nhắm đến dân văn phòng giờ trưa, nhận tiệc đến 50 khách, nghỉ thứ Hai.",
+      "q": [
+        {
+          "t": "Who does the restaurant hope to attract?",
+          "o": [
+            "Office workers at lunchtime",
+            "Tourists",
+            "University students",
+            "Families on weekends"
+          ],
+          "a": 0,
+          "why": "“hope to attract office workers during the lunch hour”.",
+          "w": "attract"
+        },
+        {
+          "t": "What will customers receive if they book online before the end of the month?",
+          "o": [
+            "A free dessert",
+            "A discount of 10 percent",
+            "A gift card",
+            "A free drink"
+          ],
+          "a": 0,
+          "why": "“will receive a free dessert”."
+        },
+        {
+          "t": "The word “cater” in paragraph 2, line 1, is closest in meaning to",
+          "o": [
+            "provide food for",
+            "clean up after",
+            "advertise to",
+            "bargain with"
+          ],
+          "a": 0,
+          "why": "cater events = phục vụ tiệc/đồ ăn cho sự kiện.",
+          "w": "cater"
+        },
+        {
+          "t": "When is the restaurant closed?",
+          "o": [
+            "On Mondays",
+            "On Sundays",
+            "On Tuesdays",
+            "On weekends"
+          ],
+          "a": 0,
+          "why": "“It is closed on Mondays”."
+        }
+      ]
+    },
+    {
+      "kind": "Notice",
+      "head": "Warehouse Safety Training",
+      "text": "All warehouse employees must complete the new safety course by March 15. The course takes three hours and will be conducted by an outside consultant in the main conference room. Sessions are available on weekday mornings and afternoons; supervisors will assign each employee to a session.\n\nEmployees who hold a valid safety certificate issued within the past two years are not required to take the course, but they must submit a copy of the certificate to their supervisor by March 1.\n\nAttendance will be recorded, and a certificate will be given to each participant upon completion.",
+      "sum": "Nhân viên kho phải học khóa an toàn trước 15/3; ai có chứng chỉ cấp trong 2 năm qua thì được miễn nhưng phải nộp bản sao trước 1/3.",
+      "q": [
+        {
+          "t": "Who is NOT required to take the course?",
+          "o": [
+            "Employees with a recent safety certificate",
+            "Employees who work in the office",
+            "Supervisors",
+            "New employees"
+          ],
+          "a": 0,
+          "why": "“hold a valid safety certificate issued within the past two years are not required to take the course”."
+        },
+        {
+          "t": "Who will assign employees to the training sessions?",
+          "o": [
+            "Supervisors",
+            "An outside consultant",
+            "The personnel office",
+            "The employees themselves"
+          ],
+          "a": 0,
+          "why": "“supervisors will assign each employee to a session”."
+        },
+        {
+          "t": "The word “conducted” in paragraph 1, line 2, is closest in meaning to",
+          "o": [
+            "led",
+            "measured",
+            "recorded",
+            "postponed"
+          ],
+          "a": 0,
+          "why": "conducted by a consultant = do chuyên gia tiến hành/dẫn dắt (led).",
+          "w": "conduct"
+        },
+        {
+          "t": "What will each participant receive after completing the course?",
+          "o": [
+            "A certificate",
+            "A bonus",
+            "A uniform",
+            "A day off"
+          ],
+          "a": 0,
+          "why": "“a certificate will be given to each participant upon completion”.",
+          "w": "certificate"
+        }
+      ]
+    },
+    {
+      "kind": "Letter",
+      "head": "Orion Media — 45 Harbor Road\nJune 2",
+      "text": "Dear Ms. Navarro,\n\nWe are delighted to offer you the position of Marketing Manager at Orion Media. The board has approved your appointment effective July 1. Your annual salary will be $68,000, and you will be eligible for health insurance after ninety days.\n\nPlease indicate your acceptance by signing the enclosed contract and returning it by June 10. If you have any questions about the terms, do not hesitate to contact me. We look forward to welcoming you to the team.\n\nSincerely,\nPeter Hall\nHuman Resources Director",
+      "sum": "Orion Media mời bà Navarro làm Giám đốc Marketing từ 1/7, lương 68.000$/năm, bảo hiểm sau 90 ngày; ký hợp đồng gửi lại trước 10/6.",
+      "q": [
+        {
+          "t": "What is the purpose of the letter?",
+          "o": [
+            "To offer a job",
+            "To invite Ms. Navarro to an interview",
+            "To announce a promotion",
+            "To request a reference"
+          ],
+          "a": 0,
+          "why": "“We are delighted to offer you the position of Marketing Manager”."
+        },
+        {
+          "t": "What must Ms. Navarro do by June 10?",
+          "o": [
+            "Sign and return a contract",
+            "Start her new job",
+            "Visit the Human Resources office",
+            "Submit a medical report"
+          ],
+          "a": 0,
+          "why": "“signing the enclosed contract and returning it by June 10”."
+        },
+        {
+          "t": "When will Ms. Navarro be eligible for health insurance?",
+          "o": [
+            "After ninety days",
+            "On July 1",
+            "Immediately",
+            "After one year"
+          ],
+          "a": 0,
+          "why": "“eligible for health insurance after ninety days”."
+        },
+        {
+          "t": "The word “approved” in paragraph 1, line 2, is closest in meaning to",
+          "o": [
+            "officially agreed to",
+            "carefully reviewed",
+            "publicly announced",
+            "slightly changed"
+          ],
+          "a": 0,
+          "why": "approve = phê duyệt, chính thức đồng ý.",
+          "w": "approve"
+        }
+      ]
+    },
+    {
+      "kind": "Notice",
+      "head": "Credit Department — Overdue Account Notice",
+      "text": "Dear Customer,\n\nOur records show that invoice #5530, in the amount of $1,850, was due on August 1 and remains unpaid. A late fee of 2 percent will be added to any balance not paid by August 31.\n\nTo avoid additional charges, please pay by bank transfer, check, or credit card. If you have already sent your payment, please disregard this notice. Customers who are experiencing financial difficulty may request a payment plan by contacting our credit department.",
+      "sum": "Hóa đơn #5530 (1.850$) quá hạn từ 1/8; sau 31/8 sẽ tính phí trễ 2%; có thể thanh toán chuyển khoản, séc, thẻ hoặc xin trả góp.",
+      "q": [
+        {
+          "t": "What does the notice ask the customer to do?",
+          "o": [
+            "Pay an overdue invoice",
+            "Order more products",
+            "Return a defective item",
+            "Update an address"
+          ],
+          "a": 0,
+          "why": "Hóa đơn đã đến hạn mà chưa thanh toán → yêu cầu trả."
+        },
+        {
+          "t": "What will happen if the balance is not paid by August 31?",
+          "o": [
+            "A late fee will be added.",
+            "The account will be closed.",
+            "The goods will be recalled.",
+            "A lawyer will be hired."
+          ],
+          "a": 0,
+          "why": "“A late fee of 2 percent will be added”."
+        },
+        {
+          "t": "Which payment method is NOT mentioned in the notice?",
+          "o": [
+            "Cash",
+            "Check",
+            "Credit card",
+            "Bank transfer"
+          ],
+          "a": 0,
+          "why": "Bài nêu chuyển khoản, séc, thẻ tín dụng; không nêu tiền mặt."
+        },
+        {
+          "t": "The word “charges” in paragraph 2, line 1, is closest in meaning to",
+          "o": [
+            "fees",
+            "accusations",
+            "attacks",
+            "responsibilities"
+          ],
+          "a": 0,
+          "why": "additional charges = các khoản phí phát sinh (fees).",
+          "w": "charge"
+        }
+      ]
+    },
+    {
+      "kind": "Press release",
+      "head": "Zenith Appliances Introduces New Washer",
+      "text": "Zenith Appliances announced today the release of the Aqua 500, a washing machine with a capacity of 12 kilograms and a quiet motor. The company expects strong demand because the machine uses 30 percent less water than comparable models.\n\nThe Aqua 500 will be available in stores nationwide from October 15 at a suggested retail price of $749. Customers who purchase the machine before November 30 will receive a free five-year warranty.\n\n“Our research showed that families want larger machines that are still energy efficient,” said product manager Hiro Sato.",
+      "sum": "Zenith ra mắt máy giặt Aqua 500 (12 kg, tiết kiệm 30% nước), bán từ 15/10 giá 749$, mua trước 30/11 được bảo hành 5 năm miễn phí.",
+      "q": [
+        {
+          "t": "What is the press release about?",
+          "o": [
+            "A new washing machine",
+            "A store opening",
+            "A price reduction",
+            "A product recall"
+          ],
+          "a": 0,
+          "why": "“announced today the release of the Aqua 500, a washing machine”."
+        },
+        {
+          "t": "Why does the company expect strong demand?",
+          "o": [
+            "The machine uses less water than similar models.",
+            "The price is very low.",
+            "It comes in many colors.",
+            "It is made locally."
+          ],
+          "a": 0,
+          "why": "“uses 30 percent less water than comparable models”.",
+          "w": "demand"
+        },
+        {
+          "t": "The word “capacity” in paragraph 1, line 1, is closest in meaning to",
+          "o": [
+            "amount it can hold",
+            "length of warranty",
+            "cost of repair",
+            "speed of operation"
+          ],
+          "a": 0,
+          "why": "capacity of 12 kilograms = sức chứa 12 kg.",
+          "w": "capacity"
+        },
+        {
+          "t": "What will customers receive if they buy the machine before November 30?",
+          "o": [
+            "A free five-year warranty",
+            "A $50 discount",
+            "Free delivery",
+            "A second machine"
+          ],
+          "a": 0,
+          "why": "“will receive a free five-year warranty”."
+        }
+      ]
+    },
+    {
+      "kind": "E-mail",
+      "head": "To: Mr. Alan Brooks\nFrom: SkyBridge Airlines\nSubject: Flight change",
+      "text": "Dear Mr. Brooks,\n\nWe regret to inform you that Flight SB 204 to Singapore on March 9 has been delayed because of technical problems. The new departure time is 6:45 p.m., instead of 2:30 p.m. You will still arrive at Changi Airport the same evening.\n\nPassengers affected by the delay may use the airport lounge and will receive a meal voucher worth $15. If you prefer to change to another flight, please call our reservations office before 12:00 noon; a change fee will not apply. We apologize for the inconvenience.\n\nSkyBridge Customer Care",
+      "sum": "Chuyến SB 204 đi Singapore ngày 9/3 bị hoãn từ 14:30 sang 18:45 do sự cố kỹ thuật; hành khách được dùng phòng chờ, phiếu ăn 15$, đổi chuyến miễn phí nếu gọi trước 12h.",
+      "q": [
+        {
+          "t": "Why was the e-mail sent?",
+          "o": [
+            "To inform a passenger of a flight delay",
+            "To confirm a ticket purchase",
+            "To announce a new route",
+            "To offer a seat upgrade"
+          ],
+          "a": 0,
+          "why": "“Flight SB 204 … has been delayed”."
+        },
+        {
+          "t": "How long is the delay?",
+          "o": [
+            "More than four hours",
+            "About one hour",
+            "Two hours",
+            "Until the next day"
+          ],
+          "a": 0,
+          "why": "Từ 2:30 p.m. đến 6:45 p.m. = 4 giờ 15 phút."
+        },
+        {
+          "t": "What are affected passengers offered?",
+          "o": [
+            "Lounge access and a meal voucher",
+            "A free hotel room",
+            "A full refund",
+            "Free baggage service"
+          ],
+          "a": 0,
+          "why": "“may use the airport lounge and will receive a meal voucher”."
+        },
+        {
+          "t": "The word “delayed” in paragraph 1, line 2, is closest in meaning to",
+          "o": [
+            "made late",
+            "canceled",
+            "completed",
+            "approved"
+          ],
+          "a": 0,
+          "why": "delayed = bị hoãn, trễ giờ (made late).",
+          "w": "delay"
+        }
+      ]
+    },
+    {
+      "kind": "Memo",
+      "head": "MEMO\nTo: All Staff\nFrom: Facilities Department\nSubject: Reducing paper consumption",
+      "text": "In an effort to cut costs and protect the environment, the company will reduce paper consumption by 30 percent this year. Beginning next month, all printers will be set to print on both sides of the page by default. Meeting agendas and reports will be circulated by e-mail rather than printed.\n\nEmployees who need to print large documents should use the print room on the second floor, where a staff member will assist them. A monthly report on paper use for each department will be posted on the intranet. Departments that meet the target will be recognized at the annual dinner.",
+      "sum": "Công ty giảm 30% lượng giấy: in hai mặt mặc định, gửi tài liệu qua email, in số lượng lớn ở phòng in tầng 2; phòng ban đạt chỉ tiêu được khen tại tiệc cuối năm.",
+      "q": [
+        {
+          "t": "What is the main purpose of the memo?",
+          "o": [
+            "To explain a plan to reduce paper use",
+            "To announce a new printer",
+            "To ask for budget suggestions",
+            "To close the print room"
+          ],
+          "a": 0,
+          "why": "“the company will reduce paper consumption by 30 percent”.",
+          "w": "consume"
+        },
+        {
+          "t": "How will meeting agendas be distributed?",
+          "o": [
+            "By e-mail",
+            "On the intranet only",
+            "By hand",
+            "In the print room"
+          ],
+          "a": 0,
+          "why": "“agendas and reports will be circulated by e-mail rather than printed”."
+        },
+        {
+          "t": "The word “circulated” in paragraph 1, line 3, is closest in meaning to",
+          "o": [
+            "distributed",
+            "turned",
+            "repeated",
+            "collected"
+          ],
+          "a": 0,
+          "why": "circulate = lưu hành, phân phát (distributed).",
+          "w": "circulate"
+        },
+        {
+          "t": "What will happen to departments that meet the target?",
+          "o": [
+            "They will be recognized at the annual dinner.",
+            "They will receive a cash bonus.",
+            "They will get new printers.",
+            "They will move to a new floor."
+          ],
+          "a": 0,
+          "why": "“will be recognized at the annual dinner”."
+        }
+      ]
+    },
+    {
+      "kind": "Online review",
+      "head": "Customer Review — Blue Harbor Hotel ★★★★☆",
+      "text": "I stayed at the Blue Harbor Hotel for three nights during a business trip. The room was spacious and clean, and the staff were helpful when I asked for an additional pillow. I especially appreciated the free shuttle to the convention center, which saved me a lot of time.\n\nHowever, the Wi-Fi in my room was unreliable, and I had to work in the lobby on the second evening. I mentioned the problem at the front desk, and the manager promised to look into it. Overall, I would recommend this hotel to other business travelers, provided that the internet is improved.",
+      "sum": "Khách công tác khen phòng sạch, nhân viên nhiệt tình, xe đưa đón miễn phí; phàn nàn Wi-Fi chập chờn; vẫn giới thiệu nếu cải thiện internet.",
+      "q": [
+        {
+          "t": "Why did the reviewer stay at the hotel?",
+          "o": [
+            "For a business trip",
+            "For a vacation",
+            "For a wedding",
+            "For a conference he organized"
+          ],
+          "a": 0,
+          "why": "“during a business trip”."
+        },
+        {
+          "t": "What did the reviewer like most?",
+          "o": [
+            "The free shuttle to the convention center",
+            "The breakfast",
+            "The price",
+            "The swimming pool"
+          ],
+          "a": 0,
+          "why": "“I especially appreciated the free shuttle”."
+        },
+        {
+          "t": "What problem did the reviewer experience?",
+          "o": [
+            "Unreliable Wi-Fi",
+            "A noisy room",
+            "A late check-in",
+            "A missing pillow"
+          ],
+          "a": 0,
+          "why": "“the Wi-Fi in my room was unreliable”."
+        },
+        {
+          "t": "The word “appreciated” in paragraph 1, line 3, is closest in meaning to",
+          "o": [
+            "valued",
+            "increased",
+            "estimated",
+            "noticed"
+          ],
+          "a": 0,
+          "why": "appreciate = cảm kích, đánh giá cao (valued). Lưu ý appreciate còn nghĩa “tăng giá” — không hợp ngữ cảnh.",
+          "w": "appreciate"
+        }
+      ]
+    },
+    {
+      "kind": "Double passage",
+      "docs": [
+        {
+          "kind": "Advertisement",
+          "head": "Marketing Assistant — Pinewood Furniture",
+          "text": "Pinewood Furniture is looking for a marketing assistant to join our team.\n\nRequirements:\n• At least two years of experience in marketing\n• Skill in design software\n• Fluent English\n\nApplicants should send a résumé and a portfolio of previous work to the Human Resources office by November 15. Interviews will take place in late November. Salary: $42,000–$48,000 per year, depending on experience."
+        },
+        {
+          "kind": "E-mail",
+          "head": "To: Pinewood Human Resources\nFrom: Sara Lim\nSubject: Marketing Assistant position",
+          "text": "Dear Sir or Madam,\n\nI am writing to apply for the marketing assistant position. For the past three years, I have worked at a small advertising agency, where I designed brochures and posters using DesignPro. I speak English and Korean fluently.\n\nAttached is my résumé. My portfolio is too large to send by e-mail, so I have posted it on my Web site (see link below). I am available for an interview on any afternoon in the last two weeks of November. I would also like to ask whether the salary is negotiable.\n\nSincerely,\nSara Lim"
+        }
+      ],
+      "sum": "Pinewood tuyển trợ lý marketing (≥2 năm kinh nghiệm, thạo phần mềm thiết kế, tiếng Anh tốt); Sara Lim có 3 năm kinh nghiệm, đưa portfolio lên web và hỏi về lương.",
+      "q": [
+        {
+          "t": "What is the purpose of the advertisement?",
+          "o": [
+            "To recruit an employee",
+            "To promote furniture",
+            "To announce a sale",
+            "To advertise a training course"
+          ],
+          "a": 0,
+          "why": "“looking for a marketing assistant to join our team”."
+        },
+        {
+          "t": "According to the advertisement, what should applicants send?",
+          "o": [
+            "A résumé and a portfolio",
+            "A letter of reference",
+            "A copy of their diploma",
+            "A writing sample"
+          ],
+          "a": 0,
+          "why": "“send a résumé and a portfolio of previous work”."
+        },
+        {
+          "t": "What does Ms. Lim say about her portfolio?",
+          "o": [
+            "She posted it on a Web site.",
+            "She will bring it to the interview.",
+            "She attached it to the e-mail.",
+            "She mailed it separately."
+          ],
+          "a": 0,
+          "why": "“I have posted it on my Web site”."
+        },
+        {
+          "t": "What can be inferred about Ms. Lim?",
+          "o": [
+            "She has more experience than the job requires.",
+            "She has worked at Pinewood before.",
+            "She is not able to attend an interview.",
+            "She has no experience with design software."
+          ],
+          "a": 0,
+          "why": "Quảng cáo cần ≥2 năm; Sara có 3 năm → nhiều hơn yêu cầu (cần đối chiếu cả hai văn bản)."
+        },
+        {
+          "t": "The word “available” in the e-mail, paragraph 2, line 2, is closest in meaning to",
+          "o": [
+            "free",
+            "cheap",
+            "ready to buy",
+            "in stock"
+          ],
+          "a": 0,
+          "why": "available for an interview = rảnh để phỏng vấn (free).",
+          "w": "available"
+        }
+      ]
+    },
+    {
+      "kind": "Double passage",
+      "docs": [
+        {
+          "kind": "Notice",
+          "head": "Conference Room Reservation Policy",
+          "text": "• Rooms must be reserved at least 48 hours in advance through the online calendar.\n• Reservations longer than three hours require approval from the office manager.\n• Cancellations must be made at least 24 hours before the meeting; otherwise, the department will be charged $30.\n• Room A seats 8 people. Room B seats 20 people and has video equipment."
+        },
+        {
+          "kind": "E-mail",
+          "head": "To: Office Manager\nFrom: Kevin Moore\nDate: Tuesday, March 18, 3:40 p.m.\nSubject: Room B reservation",
+          "text": "I just booked Room B online for Thursday, March 20, from 9:00 a.m. to 1:00 p.m. for a client presentation. About fifteen people will attend, and we will need the video equipment.\n\nI know the policy requires your approval for longer reservations, so please let me know if the booking is acceptable. Thank you for your help.\n\nKevin Moore\nSales Department"
+        }
+      ],
+      "sum": "Quy định đặt phòng họp: đặt trước ≥48 giờ, >3 giờ cần quản lý duyệt, hủy sau hạn bị phạt 30$. Kevin đặt phòng B (4 giờ, 15 người) lúc 15:40 thứ Ba cho 9:00 thứ Năm.",
+      "q": [
+        {
+          "t": "What is the notice mainly about?",
+          "o": [
+            "Rules for booking meeting rooms",
+            "A new conference schedule",
+            "Equipment repairs",
+            "A change in office hours"
+          ],
+          "a": 0,
+          "why": "Văn bản liệt kê quy định đặt phòng họp."
+        },
+        {
+          "t": "Why is Mr. Moore writing to the office manager?",
+          "o": [
+            "To get approval for a long reservation",
+            "To cancel a meeting",
+            "To report a broken projector",
+            "To ask about room prices"
+          ],
+          "a": 0,
+          "why": "Anh đặt 4 giờ (>3 giờ) nên cần quản lý đồng ý."
+        },
+        {
+          "t": "Why did Mr. Moore choose Room B?",
+          "o": [
+            "It can seat his group and has video equipment.",
+            "It is the closest to his office.",
+            "It is cheaper than Room A.",
+            "It is available all week."
+          ],
+          "a": 0,
+          "why": "15 người > 8 chỗ của phòng A; phòng B có 20 chỗ và thiết bị video (đối chiếu cả hai văn bản)."
+        },
+        {
+          "t": "What can be inferred about Mr. Moore's reservation?",
+          "o": [
+            "It was made with less than the required notice.",
+            "It is shorter than three hours.",
+            "It will cost the department $30.",
+            "It was already approved."
+          ],
+          "a": 0,
+          "why": "Đặt lúc 3:40 p.m. thứ Ba cho 9:00 a.m. thứ Năm = chưa đủ 48 giờ."
+        },
+        {
+          "t": "The word “charged” in the notice, line 3, is closest in meaning to",
+          "o": [
+            "billed",
+            "accused",
+            "loaded",
+            "rushed"
+          ],
+          "a": 0,
+          "why": "will be charged $30 = bị tính phí 30$ (billed).",
+          "w": "charge"
+        }
+      ]
+    },
+    {
+      "kind": "Double passage",
+      "docs": [
+        {
+          "kind": "Invoice",
+          "head": "OFFICE SUPPLY DEPOT — Invoice #3071\nDate: June 5 | Customer: Harmon Law Office",
+          "text": "Paper (A4), 20 boxes @ $18 ........ $360\nPens, 10 boxes @ $6 ............... $60\nInk cartridges, 4 @ $45 ........... $180\nDelivery .......................... $20\n\nTOTAL: $620\nPayment is due within 30 days of the invoice date."
+        },
+        {
+          "kind": "E-mail",
+          "head": "To: Office Supply Depot\nFrom: Harmon Law Office\nDate: June 9\nSubject: Order #3071",
+          "text": "We received our delivery yesterday and checked the contents. Only 16 boxes of paper arrived, although we were billed for 20. In addition, two of the ink cartridges were damaged.\n\nPlease deduct the cost of the missing paper from the invoice and send us replacement cartridges. We intend to pay the corrected invoice by the due date."
+        }
+      ],
+      "sum": "Hóa đơn 620$ gồm 20 hộp giấy; văn phòng luật chỉ nhận 16 hộp và 2 hộp mực hỏng, yêu cầu trừ tiền giấy thiếu và gửi mực thay thế.",
+      "q": [
+        {
+          "t": "What is the total amount on the invoice?",
+          "o": [
+            "$620",
+            "$580",
+            "$360",
+            "$660"
+          ],
+          "a": 0,
+          "why": "“TOTAL: $620”."
+        },
+        {
+          "t": "What is the problem with the delivery?",
+          "o": [
+            "Fewer boxes of paper arrived than were billed.",
+            "The pens were the wrong color.",
+            "The delivery was one week late.",
+            "The invoice was sent to the wrong address."
+          ],
+          "a": 0,
+          "why": "“Only 16 boxes of paper arrived, although we were billed for 20”."
+        },
+        {
+          "t": "How much should be deducted for the missing paper?",
+          "o": [
+            "$72",
+            "$18",
+            "$90",
+            "$36"
+          ],
+          "a": 0,
+          "why": "Thiếu 4 hộp × $18 = $72 (cần lấy đơn giá ở hóa đơn).",
+          "w": "deduct"
+        },
+        {
+          "t": "What does the law office ask the company to send?",
+          "o": [
+            "Replacement ink cartridges",
+            "A new invoice",
+            "More paper",
+            "A refund check"
+          ],
+          "a": 0,
+          "why": "“send us replacement cartridges”."
+        },
+        {
+          "t": "The word “billed” in the e-mail, paragraph 1, line 2, is closest in meaning to",
+          "o": [
+            "charged",
+            "announced",
+            "advertised",
+            "invited"
+          ],
+          "a": 0,
+          "why": "billed for 20 = bị tính tiền 20 hộp (charged).",
+          "w": "bill"
+        }
+      ]
+    },
+    {
+      "kind": "Double passage",
+      "docs": [
+        {
+          "kind": "Announcement",
+          "head": "Annual Company Picnic",
+          "text": "Saturday, July 12 | Riverside Park | 11:00 a.m.–4:00 p.m.\n\nFood and drinks will be provided, and there will be games for children. Employees must confirm their attendance and the number of guests by June 30 using the sign-up sheet in the lobby. A free bus will leave headquarters at 10:15 a.m."
+        },
+        {
+          "kind": "Notice",
+          "head": "Notice — July 9",
+          "text": "Because of the weather forecast, the company picnic has been rescheduled to Sunday, July 20. The location and hours remain the same, but the bus will now leave headquarters at 10:00 a.m.\n\nEmployees who have already signed up do not need to register again. Those who cannot attend on the new date should inform Ms. Lee in Human Resources by July 15."
+        }
+      ],
+      "sum": "Buổi picnic công ty bị dời từ thứ Bảy 12/7 sang Chủ nhật 20/7 vì thời tiết; địa điểm và giờ giữ nguyên, xe khởi hành sớm hơn lúc 10:00; ai không dự được báo cô Lee trước 15/7.",
+      "q": [
+        {
+          "t": "What is the purpose of the second notice?",
+          "o": [
+            "To announce a new date for the picnic",
+            "To cancel the picnic",
+            "To change the location",
+            "To ask for volunteers"
+          ],
+          "a": 0,
+          "why": "“has been rescheduled to Sunday, July 20”."
+        },
+        {
+          "t": "What will remain the same on the new date?",
+          "o": [
+            "The location and hours",
+            "The day of the week",
+            "The departure time of the bus",
+            "The number of guests"
+          ],
+          "a": 0,
+          "why": "“The location and hours remain the same”."
+        },
+        {
+          "t": "When will the bus leave on the new date?",
+          "o": [
+            "10:00 a.m.",
+            "10:15 a.m.",
+            "11:00 a.m.",
+            "4:00 p.m."
+          ],
+          "a": 0,
+          "why": "Thông báo thứ hai: “the bus will now leave headquarters at 10:00 a.m.” (khác 10:15 ở thông báo đầu)."
+        },
+        {
+          "t": "What should employees who cannot attend on July 20 do?",
+          "o": [
+            "Inform Ms. Lee by July 15",
+            "Register again",
+            "Sign the sheet in the lobby",
+            "Call the park office"
+          ],
+          "a": 0,
+          "why": "“should inform Ms. Lee in Human Resources by July 15”."
+        },
+        {
+          "t": "The word “confirm” in the announcement, line 2, is closest in meaning to",
+          "o": [
+            "verify",
+            "deny",
+            "cancel",
+            "postpone"
+          ],
+          "a": 0,
+          "why": "confirm attendance = xác nhận sẽ tham dự (verify).",
+          "w": "confirm"
+        }
+      ]
+    },
+    {
+      "kind": "Double passage",
+      "docs": [
+        {
+          "kind": "Article",
+          "head": "City to Build New Bike Lanes",
+          "text": "The city will construct twelve kilometers of bike lanes on Park Avenue and Mill Road over the next year. The $2 million project was approved by the city council last week. Supporters say the lanes will reduce traffic congestion and make cycling safer.\n\nConstruction will begin in April, and parts of the roads may be closed temporarily."
+        },
+        {
+          "kind": "Letter to the editor",
+          "head": "Letter to the Editor — From a Mill Road shop owner",
+          "text": "I appreciate the city's goal of encouraging cycling. However, I am concerned about the temporary road closures. Many of my customers drive, and a closure could reduce my sales for months.\n\nI urge the city to schedule the work at night or on weekends and to inform business owners well in advance. I would also like to see more parking built nearby."
+        }
+      ],
+      "sum": "Thành phố xây 12 km làn xe đạp trên Park Avenue và Mill Road (2 triệu đô, khởi công tháng 4); chủ tiệm trên Mill Road lo đường bị cấm làm giảm doanh thu và đề nghị thi công ban đêm/cuối tuần.",
+      "q": [
+        {
+          "t": "What is the main subject of the article?",
+          "o": [
+            "A plan to build bike lanes",
+            "A new bus route",
+            "A road repair budget",
+            "A traffic law"
+          ],
+          "a": 0,
+          "why": "“The city will construct twelve kilometers of bike lanes”."
+        },
+        {
+          "t": "How much will the project cost?",
+          "o": [
+            "$2 million",
+            "$12 million",
+            "$20,000",
+            "$200,000"
+          ],
+          "a": 0,
+          "why": "“The $2 million project”."
+        },
+        {
+          "t": "What is the letter writer's main concern?",
+          "o": [
+            "Road closures could hurt business.",
+            "Cycling is dangerous.",
+            "The project costs too much.",
+            "The lanes will be too narrow."
+          ],
+          "a": 0,
+          "why": "“a closure could reduce my sales for months”."
+        },
+        {
+          "t": "Where is the letter writer's shop probably located?",
+          "o": [
+            "On a road where lanes will be built",
+            "Next to the city council",
+            "In a different city",
+            "Near a parking garage"
+          ],
+          "a": 0,
+          "why": "Tác giả có tiệm trên Mill Road — con đường được nhắc trong bài báo (đối chiếu hai văn bản)."
+        },
+        {
+          "t": "The word “congestion” in the article, paragraph 1, line 3, is closest in meaning to",
+          "o": [
+            "heavy traffic",
+            "pollution",
+            "noise",
+            "danger"
+          ],
+          "a": 0,
+          "why": "traffic congestion = tắc nghẽn giao thông.",
+          "w": "congestion"
+        }
       ]
     }
   ]

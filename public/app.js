@@ -570,13 +570,19 @@ function viewPractice() {
     <div class="card">
       <span class="tag">PART 7</span><h2 style="margin:.2rem 0">Reading Comprehension — đọc hiểu</h2>
       <p class="muted small">Đề thật: 54 câu với email, thông báo, quảng cáo, bài báo, tin nhắn… Mỗi bài ở đây có câu hỏi chi tiết, suy luận, câu <b>NOT</b> và câu <b>từ vựng trong ngữ cảnh</b> (“từ X gần nghĩa nhất với…”).</p>
-      <label for="p7n">Số bài đọc</label>
-      <select id="p7n"><option value="1">1 bài (3–4 câu)</option><option value="3" selected>3 bài (~11 câu)</option><option value="5">5 bài (~19 câu)</option></select>
+      <label for="p7t">Dạng bài</label>
+      <select id="p7t">
+        <option value="single">Đoạn đơn (1 văn bản / bài)</option>
+        <option value="double">Đoạn kép (2 văn bản liên quan, có câu hỏi đối chiếu)</option>
+        <option value="mix">Trộn cả hai</option>
+      </select>
+      <label for="p7n">Số bài / bộ đề</label>
+      <select id="p7n"><option value="1">1</option><option value="3" selected>3</option><option value="5">5</option></select>
       <button class="primary big" id="p7go" style="margin-top:1rem">Làm Part 7</button>
     </div>`;
   $("#p5go").addEventListener("click", () => startPart5(Number($("#p5n").value), $("#p5s").value));
   $("#p6go").addEventListener("click", () => startPart6(Number($("#p6n").value)));
-  $("#p7go").addEventListener("click", () => startPart7(Number($("#p7n").value)));
+  $("#p7go").addEventListener("click", () => startPart7(Number($("#p7n").value), $("#p7t").value));
 }
 
 // ---------- Part 5 ----------
@@ -749,12 +755,13 @@ function finishPart6(P, total) {
 }
 
 // ---------- Part 7 ----------
-async function startPart7(n) {
+async function startPart7(n, type = "mix") {
   app.innerHTML = '<p class="muted center">Đang tải đề…</p>';
   let data;
   try { data = S._p7 ||= await fetch("/part7.json").then((r) => r.json()); }
   catch (e) { app.innerHTML = `<div class="err">Không tải được đề: ${esc(e.message)}</div>`; return; }
-  const items = shuffle(data.passages).slice(0, n).map((ps) => ({
+  const pool = data.passages.filter((ps) => (type === "mix" ? true : type === "double" ? !!ps.docs : !ps.docs));
+  const items = shuffle(pool).slice(0, n).map((ps) => ({
     ...ps,
     q: ps.q.map((q) => { const idx = shuffle(q.o.map((_, i) => i)); return { t: q.t, w: q.w, options: idx.map((i) => q.o[i]), ans: idx.indexOf(q.a), why: q.why, chosen: null }; }),
   }));
@@ -768,9 +775,10 @@ function viewPart7(P) {
       <span class="muted small" id="cnt"></span></div>
     <div id="res"></div>
     ${P.items.map((ps, pi) => `
-      <div class="card passage"><span class="tag">${esc(ps.kind)}</span>
-        <div class="phead">${esc(ps.head).replace(/\n/g, "<br>")}</div>
-        <div class="ptext" style="margin-bottom:.4rem">${esc(ps.text).replace(/\n/g, "<br>")}</div>
+      <div class="card passage"><span class="tag">${ps.docs ? "ĐOẠN KÉP · " + ps.docs.length + " văn bản" : esc(ps.kind)}</span>
+        ${(ps.docs || [ps]).map((d, di) => `<div class="doc">${ps.docs ? `<div class="doc-n">Văn bản ${di + 1} — ${esc(d.kind)}</div>` : ""}
+          <div class="phead">${esc(d.head).replace(/\n/g, "<br>")}</div>
+          <div class="ptext" style="margin-bottom:.4rem">${esc(d.text).replace(/\n/g, "<br>")}</div></div>`).join("")}
         ${ps.q.map((q, qi) => `<div class="pq" data-p="${pi}" data-q="${qi}"><div class="pqn">Câu ${qi + 1}</div>
           <div style="font-weight:600;margin:.2rem 0 .4rem">${esc(q.t)}</div>
           <div class="opts">${q.options.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${LETTERS[i]}</kbd><span>${esc(o)}</span></button>`).join("")}</div>

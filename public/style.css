@@ -109,3 +109,6 @@ header nav a { white-space: nowrap; }
 .pqn { font-weight: 700; color: var(--muted); font-size: .85rem; }
 .pq .opt { padding: .6rem .8rem; }
 .why { margin-top: .5rem; font-size: .92rem; background: var(--bg); padding: .5rem .7rem; border-radius: 8px; }
+.doc { background: var(--bg); border-radius: 10px; padding: .6rem .9rem; margin: .6rem 0; }
+.doc .phead { border-bottom: none; margin-bottom: .3rem; padding-bottom: 0; }
+.doc-n { font-size: .8rem; font-weight: 700; color: var(--primary); margin-bottom: .2rem; }
