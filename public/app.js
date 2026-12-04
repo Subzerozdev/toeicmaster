@@ -70,6 +70,26 @@ const dueCards = (now) => S.cards
   .sort((a, b) => S.prog.get(a.id).due - S.prog.get(b.id).due);
 const unseenCards = () => S.cards.filter((c) => !S.prog.has(c.id));
 
+// ======================= Giao diện sáng / tối =======================
+const THEMES = [["auto", "🌓", "Tự động theo thiết bị"], ["light", "☀️", "Sáng"], ["dark", "🌙", "Tối"]];
+function applyTheme() {
+  const t = localStorage.getItem("tm_theme") || "auto";
+  const root = document.documentElement;
+  if (t === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", t);
+  const dark = t === "dark" || (t === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
+  const meta = $('meta[name="theme-color"]'); if (meta) meta.content = dark ? "#0f1420" : "#2563eb";
+  const cur = THEMES.find((x) => x[0] === t);
+  $$(".theme-btn").forEach((b) => { b.textContent = cur[1]; b.title = "Giao diện: " + cur[2] + " (bấm để đổi)"; });
+}
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".theme-btn")) return;
+  const t = localStorage.getItem("tm_theme") || "auto";
+  localStorage.setItem("tm_theme", THEMES[(THEMES.findIndex((x) => x[0] === t) + 1) % THEMES.length][0]);
+  applyTheme();
+});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
+applyTheme();
+
 // ======================= Router =======================
 function route() {
   clearTimeout(S.timer); setKeys(null);
@@ -96,6 +116,7 @@ $("#logout").addEventListener("click", async () => {
 // ======================= Đăng nhập / Đăng ký =======================
 function viewAuth(mode = "login") {
   app.innerHTML = `
+    <button class="theme-btn theme-fixed"></button>
     <h1 class="center">TOEIC<span style="color:var(--primary)">Master</span></h1>
     <p class="muted center">Học từ vựng TOEIC bằng lặp lại ngắt quãng — nhớ lâu, ôn đúng lúc.</p>
     <div class="card">
@@ -113,6 +134,7 @@ function viewAuth(mode = "login") {
       </form>
     </div>`;
   $$(".tabs button").forEach((b) => b.addEventListener("click", () => viewAuth(b.dataset.m)));
+  applyTheme();
   $("#f").addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = $("#f .primary"); btn.disabled = true;

@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#2563eb" />
   <title>TOEIC Master – Học từ vựng</title>
+  <script>
+    // Áp dụng giao diện đã lưu trước khi vẽ trang để không bị nháy
+    (function () {
+      var t = localStorage.getItem("tm_theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E📘%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="/style.css" />
 </head>
@@ -17,6 +24,7 @@
       <a href="#/browse" data-nav="browse">Từ vựng</a>
       <a href="#/stats" data-nav="stats">Thống kê</a>
     </nav>
+    <button class="theme-btn" title="Đổi giao diện sáng/tối"></button>
     <button id="logout" class="link">Thoát</button>
   </header>
   <main id="app"><p class="muted center">Đang tải…</p></main>
