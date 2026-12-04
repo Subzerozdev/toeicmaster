@@ -92,3 +92,20 @@ label { display: block; font-weight: 600; margin: .8rem 0 .3rem; }
 @media (max-width: 480px) { .word { font-size: 1.9rem; } .grades button small { display: none; } }
 header nav a { white-space: nowrap; }
 @media (max-width: 480px) { header { gap: .4rem; padding: .6rem .6rem; } header nav a { padding: .3rem .5rem; font-size: .92rem; } .brand { font-size: 1rem; } kbd { display: none; } }
+
+/* Luyện đề */
+.opt.sel { background: var(--chip); border-color: var(--primary); }
+.exam-q { font-size: 1.2rem; text-align: left; margin: .8rem 0 .4rem; line-height: 1.6; }
+.exam-q .blank { min-width: 5.5rem; }
+.rv.ok { border-left: 4px solid var(--ok); } .rv.no { border-left: 4px solid var(--bad); }
+.rv-opts { list-style: none; padding: 0; margin: .6rem 0 0; font-size: .92rem; }
+.rv-opts li { padding: .25rem .5rem; border-radius: 6px; margin: .15rem 0; }
+.rv-opts li.right { background: var(--ok-bg); } .rv-opts li.wrong { background: var(--bad-bg); }
+.passage .phead { font-weight: 700; margin: .4rem 0 .6rem; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.ptext { line-height: 1.9; margin-bottom: 1rem; text-align: left; }
+.pblank { background: var(--chip); color: var(--primary); border-radius: 6px; padding: .05rem .4rem; font-weight: 700; white-space: nowrap; }
+.pblank.ok { background: var(--ok-bg); color: var(--ok); } .pblank.no { background: var(--bad-bg); color: var(--bad); }
+.pq { border-top: 1px solid var(--line); padding: .6rem 0; text-align: left; }
+.pqn { font-weight: 700; color: var(--muted); font-size: .85rem; }
+.pq .opt { padding: .6rem .8rem; }
+.why { margin-top: .5rem; font-size: .92rem; background: var(--bg); padding: .5rem .7rem; border-radius: 8px; }

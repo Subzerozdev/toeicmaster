@@ -79,11 +79,13 @@ function route() {
   $$("[data-nav]").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === hash));
   if (hash === "#/browse") return viewBrowse();
   if (hash === "#/stats") return viewStats();
+  if (hash === "#/practice") return viewPractice();
   if (hash === "#/study" && S.session) return nextItem();
   if (hash === "#/study") { location.hash = "#/"; return; }
   return viewHome();
 }
 window.addEventListener("hashchange", route);
+$$("#topbar a").forEach((a) => a.addEventListener("click", () => { if (a.getAttribute("href") === location.hash) route(); }));
 function go(h) { if (location.hash === h) route(); else location.hash = h; }
 
 $("#logout").addEventListener("click", async () => {
@@ -481,6 +483,13 @@ async function viewStats() {
       <div class="chart">${days.map((x) => `<div class="${x.reviews ? "" : "zero"}" style="height:${(x.reviews / max) * 100}%" title="${x.key}: ${x.reviews}"></div>`).join("")}</div>
       <div class="chart-x"><span>${days[0].key.slice(5)}</span><span>Hôm nay</span></div>
     </div>
+    <h2>Lịch sử luyện đề</h2>
+    <div class="card" style="padding:.3rem 1rem">
+      ${d.practice.length ? d.practice.map((x) => `<div class="item" style="cursor:default"><div class="head"><span class="w">Part ${x.part}</span>
+        <span class="vi">${new Date(x.ts + 7 * 3600000).toISOString().slice(5, 16).replace("T", " ")}${x.secs ? " · " + fmtSecs(x.secs) : ""}</span>
+        <span class="badge ${x.correct / x.total >= 0.8 ? "mastered" : x.correct / x.total >= 0.5 ? "learning" : "hard"}">${x.correct}/${x.total} · ${Math.round((x.correct / x.total) * 100)}%</span></div></div>`).join("")
+        : '<p class="muted center">Chưa làm đề nào — thử Part 5 ở mục “Luyện đề”.</p>'}
+    </div>
     <h2>Những từ hay quên nhất</h2>
     <div class="card" style="padding:.3rem 1rem">
       ${d.hardest.length ? d.hardest.map((h) => {
@@ -489,6 +498,257 @@ async function viewStats() {
           <span class="badge hard">quên ${h.lapses} · sai ${h.wrong}</span></div></div>`;
       }).join("") : '<p class="muted center">Chưa có dữ liệu — hãy học vài phiên nhé!</p>'}
     </div>`;
+}
+
+// ======================= Luyện đề (Part 5 / Part 6) =======================
+const LETTERS = ["A", "B", "C", "D"];
+const wordMap = () => (S._wm ||= new Map(S.cards.map((c) => [c.w.toLowerCase(), c])));
+const fmtSecs = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+
+// Hai từ cùng họ (vd: accept / acceptable / acceptance): trùng tiền tố, chỉ khác hậu tố
+function related(a, b) {
+  let n = 0; while (n < a.length && n < b.length && a[n] === b[n]) n++;
+  return n >= 5 && n >= Math.min(a.length, b.length) - 1;
+}
+function familyOf(card) {
+  const w = card.w.toLowerCase();
+  if (!/^[a-z]+$/.test(w)) return [];
+  const myPos = new Set(card.m.map((m) => m[0]));
+  return S.cards.filter((c) => c.id !== card.id && /^[a-z]+$/.test(c.w) && !c.m.some((m) => myPos.has(m[0])) && related(w, c.w.toLowerCase()));
+}
+
+function buildPart5(n, source) {
+  const rank = (c) => {
+    const p = S.prog.get(c.id);
+    if (source === "all") return Math.random();
+    if (!p) return 2 + Math.random();
+    if (isHard(p)) return Math.random() * 0.5;
+    if (status(p) === "learning") return 0.5 + Math.random();
+    return 1.5 + Math.random();
+  };
+  const picked = S.cards.filter(hasCloze).map((c) => [rank(c), c]).sort((a, b) => a[0] - b[0]).slice(0, n).map((x) => x[1]);
+  return shuffle(picked).map((card) => {
+    const fam = shuffle(familyOf(card));
+    let kind = "vocab", opts;
+    if (fam.length >= 2) {
+      kind = "form";
+      opts = [card.w, ...fam.slice(0, 3).map((c) => c.w)];
+      if (opts.length < 4) opts.push(...distractors(card, 6, (x) => x.w).filter((w) => !opts.includes(w)).slice(0, 4 - opts.length));
+    } else opts = [card.w, ...distractors(card, 3, (x) => x.w)];
+    const options = shuffle(opts);
+    return { card, kind, options, ans: options.indexOf(card.w), chosen: null };
+  });
+}
+
+function viewPractice() {
+  const seen = S.prog.size;
+  app.innerHTML = `
+    <h1>Luyện đề kiểu TOEIC</h1>
+    <p class="muted">Làm bài như đề thật: chọn đáp án, nộp bài rồi mới xem đáp án và giải thích. Từ bạn đã học mà làm sai sẽ được ôn lại sớm hơn.</p>
+
+    <div class="card">
+      <span class="tag">PART 5</span><h2 style="margin:.2rem 0">Incomplete Sentences — điền từ vào câu</h2>
+      <p class="muted small">Đề thật: 30 câu, mỗi câu 4 lựa chọn, gồm câu <b>từ vựng</b> và câu <b>từ loại</b> (chọn đúng dạng của từ: accept / acceptable / acceptance…).</p>
+      <label for="p5n">Số câu</label>
+      <select id="p5n"><option>10</option><option selected>20</option><option>30</option></select>
+      <label for="p5s">Chọn từ để ra đề</label>
+      <select id="p5s">
+        <option value="seen" ${seen ? "selected" : ""}>Ưu tiên từ tôi đang học / hay sai</option>
+        <option value="all" ${seen ? "" : "selected"}>Ngẫu nhiên trong toàn bộ từ vựng</option>
+      </select>
+      <button class="primary big" id="p5go" style="margin-top:1rem">Làm Part 5</button>
+    </div>
+
+    <div class="card">
+      <span class="tag">PART 6</span><h2 style="margin:.2rem 0">Text Completion — điền vào đoạn văn</h2>
+      <p class="muted small">Đề thật: 16 câu = 4 đoạn (email, thông báo, memo, bài báo) × 4 chỗ trống, có cả câu <b>điền nguyên một câu</b> và nối ý bằng liên từ.</p>
+      <label for="p6n">Số đoạn văn</label>
+      <select id="p6n"><option value="1">1 đoạn (4 câu)</option><option value="2">2 đoạn (8 câu)</option><option value="4" selected>4 đoạn (16 câu)</option></select>
+      <button class="primary big" id="p6go" style="margin-top:1rem">Làm Part 6</button>
+    </div>`;
+  $("#p5go").addEventListener("click", () => startPart5(Number($("#p5n").value), $("#p5s").value));
+  $("#p6go").addEventListener("click", () => startPart6(Number($("#p6n").value)));
+}
+
+// ---------- Part 5 ----------
+function startPart5(n, source) {
+  const qs = buildPart5(n, source);
+  if (qs.length < 1) return;
+  viewQ5({ qs, i: 0, t0: Date.now() });
+}
+
+function viewQ5(P) {
+  clearTimeout(S.timer);
+  const q = P.qs[P.i], last = P.i === P.qs.length - 1;
+  app.innerHTML = `
+    <div class="progress-top"><button class="link" id="quit">✕</button>
+      <div class="bar"><i style="width:${((P.i + 1) / P.qs.length) * 100}%"></i></div>
+      <span class="muted small">Câu ${P.i + 1}/${P.qs.length}</span></div>
+    <div class="card">
+      <span class="tag">PART 5 · ${q.kind === "form" ? "TỪ LOẠI" : "TỪ VỰNG"}</span>
+      <div class="exam-q">${P.i + 1}. ${exHTML(q.card.e[0], true)}</div>
+      <div class="opts" id="opts">${q.options.map((o, i) => `<button class="opt ${q.chosen === i ? "sel" : ""}" data-i="${i}"><kbd>${LETTERS[i]}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
+      <div class="row" style="margin-top:1rem;justify-content:space-between">
+        <button id="prev" ${P.i === 0 ? "disabled" : ""}>← Trước</button>
+        <button class="primary" id="nx">${last ? "Nộp bài" : "Tiếp →"}</button>
+      </div>
+    </div>`;
+  $("#quit").addEventListener("click", () => { if (confirm("Thoát bài làm? Kết quả sẽ không được lưu.")) { setKeys(null); go("#/practice"); } });
+  const choose = (i) => { q.chosen = i; $$(".opt").forEach((b, j) => b.classList.toggle("sel", j === i)); };
+  $$(".opt").forEach((b) => b.addEventListener("click", () => choose(Number(b.dataset.i))));
+  const prev = () => { if (P.i > 0) { P.i--; viewQ5(P); } };
+  const next = () => {
+    if (!last) { P.i++; return viewQ5(P); }
+    const blank = P.qs.filter((x) => x.chosen === null).length;
+    if (blank && !confirm(`Còn ${blank} câu chưa trả lời. Vẫn nộp bài?`)) return;
+    finishPart5(P);
+  };
+  $("#prev").addEventListener("click", prev);
+  $("#nx").addEventListener("click", next);
+  setKeys((e) => {
+    const k = e.key.toLowerCase(), idx = "1234".includes(k) && k ? Number(k) - 1 : "abcd".indexOf(k);
+    if (k.length === 1 && idx >= 0 && idx < 4) choose(idx);
+    else if (e.key === "Enter" || e.key === "ArrowRight") next();
+    else if (e.key === "ArrowLeft") prev();
+  });
+}
+
+function optInfo(w) {
+  const c = wordMap().get(w.toLowerCase());
+  return c ? `<span class="pos">${esc(c.m[0][0])}</span> ${esc(firstMeaning(c))}` : "";
+}
+
+function finishPart5(P) {
+  setKeys(null);
+  const secs = Math.round((Date.now() - P.t0) / 1000);
+  const correct = P.qs.filter((q) => q.chosen === q.ans).length;
+  syncPractice(P.qs.map((q) => ({ card: q.card, correct: q.chosen === q.ans })), 5, secs);
+  const pct = Math.round((correct / P.qs.length) * 100);
+  app.innerHTML = `
+    <div class="card center">
+      <div style="font-size:2.6rem">${pct >= 80 ? "🏆" : pct >= 50 ? "👍" : "💪"}</div>
+      <h1 style="margin:.2rem 0">${correct}/${P.qs.length} câu đúng (${pct}%)</h1>
+      <p class="muted">Thời gian: ${fmtSecs(secs)} · trung bình ${Math.round(secs / P.qs.length)} giây/câu (đề thật khoảng 20–25 giây/câu)</p>
+      <div class="row" style="justify-content:center"><button class="primary" id="again">Làm đề khác</button><button id="home">Về trang chủ</button></div>
+    </div>
+    <h2>Xem lại đáp án</h2>
+    ${P.qs.map((q, i) => {
+      const ok = q.chosen === q.ans;
+      return `<div class="card rv ${ok ? "ok" : "no"}">
+        <div class="exam-q" style="font-size:1.02rem;margin-top:0">${ok ? "✅" : "❌"} ${i + 1}. ${exHTML(q.card.e[0], false)}</div>
+        <div class="muted small">${esc(q.card.e[1])}</div>
+        <ul class="rv-opts">${q.options.map((o, j) => `<li class="${j === q.ans ? "right" : j === q.chosen ? "wrong" : ""}"><b>${LETTERS[j]}. ${esc(o)}</b> ${optInfo(o)}${j === q.chosen && !ok ? " ← bạn chọn" : ""}</li>`).join("")}</ul>
+        ${q.chosen === null ? '<div class="muted small">Bạn chưa trả lời câu này.</div>' : ""}
+        ${q.kind === "form" ? '<div class="muted small">💡 Câu từ loại: xác định chỗ trống cần danh từ / động từ / tính từ / trạng từ rồi chọn đúng dạng.</div>' : ""}
+      </div>`;
+    }).join("")}`;
+  $("#again").addEventListener("click", () => go("#/practice"));
+  $("#home").addEventListener("click", () => go("#/"));
+  window.scrollTo(0, 0);
+}
+
+// ---------- Part 6 ----------
+async function startPart6(n) {
+  app.innerHTML = '<p class="muted center">Đang tải đề…</p>';
+  let data;
+  try { data = S._p6 ||= await fetch("/part6.json").then((r) => r.json()); }
+  catch (e) { app.innerHTML = `<div class="err">Không tải được đề: ${esc(e.message)}</div>`; return; }
+  const items = shuffle(data.passages).slice(0, n).map((ps) => ({
+    ...ps,
+    q: ps.q.map((q) => { const idx = shuffle(q.o.map((_, i) => i)); return { options: idx.map((i) => q.o[i]), ans: idx.indexOf(q.a), why: q.why, chosen: null }; }),
+  }));
+  viewPart6({ items, t0: Date.now(), done: false });
+}
+
+function passageHTML(ps, pi, P) {
+  return esc(ps.text).replace(/\{(\d)\}/g, (_, n) => {
+    const q = ps.q[n - 1];
+    let inner = `(${n}) ______`, cls = "";
+    if (q.chosen !== null) inner = `(${n}) ${esc(q.options[q.chosen].length > 28 ? "…" : q.options[q.chosen])}`;
+    if (P.done) { inner = `(${n}) ${esc(q.options[q.ans].length > 28 ? "…" : q.options[q.ans])}`; cls = q.chosen === q.ans ? "ok" : "no"; }
+    return `<span class="pblank ${cls}" id="b${pi}_${n}">${inner}</span>`;
+  }).replace(/\n/g, "<br>");
+}
+
+function viewPart6(P) {
+  const total = P.items.reduce((a, ps) => a + ps.q.length, 0);
+  app.innerHTML = `
+    <div class="progress-top"><button class="link" id="quit">✕</button><h1 style="margin:0;font-size:1.2rem;flex:1">Part 6 — Text Completion</h1>
+      <span class="muted small" id="cnt"></span></div>
+    <div id="res"></div>
+    ${P.items.map((ps, pi) => `
+      <div class="card passage"><span class="tag">${esc(ps.kind)}</span>
+        <div class="phead">${esc(ps.head).replace(/\n/g, "<br>")}</div>
+        <div class="ptext" id="pt${pi}">${passageHTML(ps, pi, P)}</div>
+        ${ps.q.map((q, qi) => `<div class="pq" data-p="${pi}" data-q="${qi}"><div class="pqn">Câu ${qi + 1}</div>
+          <div class="opts">${q.options.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${LETTERS[i]}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
+          <div class="why" hidden></div></div>`).join("")}
+      </div>`).join("")}
+    <button class="primary big" id="submit">Nộp bài</button>`;
+  const upd = () => { const a = P.items.reduce((s, ps) => s + ps.q.filter((q) => q.chosen !== null).length, 0); $("#cnt").textContent = `${a}/${total} đã chọn`; };
+  upd();
+  $("#quit").addEventListener("click", () => { if (confirm("Thoát bài làm? Kết quả sẽ không được lưu.")) go("#/practice"); });
+  $$(".pq").forEach((blk) => {
+    const pi = Number(blk.dataset.p), qi = Number(blk.dataset.q), q = P.items[pi].q[qi];
+    $$(".opt", blk).forEach((b) => b.addEventListener("click", () => {
+      if (P.done) return;
+      q.chosen = Number(b.dataset.i);
+      $$(".opt", blk).forEach((x) => x.classList.toggle("sel", x === b));
+      $("#pt" + pi).innerHTML = passageHTML(P.items[pi], pi, P);
+      upd();
+    }));
+  });
+  $("#submit").addEventListener("click", () => {
+    const blank = total - P.items.reduce((s, ps) => s + ps.q.filter((q) => q.chosen !== null).length, 0);
+    if (blank && !confirm(`Còn ${blank} câu chưa trả lời. Vẫn nộp bài?`)) return;
+    finishPart6(P, total);
+  });
+}
+
+function finishPart6(P, total) {
+  P.done = true;
+  const secs = Math.round((Date.now() - P.t0) / 1000);
+  let correct = 0; const sync = [];
+  P.items.forEach((ps, pi) => {
+    ps.q.forEach((q, qi) => {
+      const ok = q.chosen === q.ans; if (ok) correct++;
+      const blk = $(`.pq[data-p="${pi}"][data-q="${qi}"]`);
+      $$(".opt", blk).forEach((b, i) => { b.classList.remove("sel"); if (i === q.ans) b.classList.add("right"); else if (i === q.chosen) b.classList.add("wrong"); });
+      $(".opts", blk).classList.add("locked");
+      const w = q.options[q.ans], info = wordMap().has(w.toLowerCase()) ? ` <span class="muted">(${optInfo(w)})</span>` : "";
+      const why = $(".why", blk);
+      why.innerHTML = `${ok ? "✅" : "❌"} Đáp án: <b>${LETTERS[q.ans]}. ${esc(w)}</b>${info}<br>${esc(q.why)}`;
+      why.hidden = false;
+    });
+    $("#pt" + pi).innerHTML = passageHTML(ps, pi, P);
+    (ps.w || []).forEach((w) => {
+      const idxs = ps.q.map((q, i) => (q.options[q.ans].toLowerCase() === w.toLowerCase() ? i : -1)).filter((i) => i >= 0);
+      const c = wordMap().get(w.toLowerCase());
+      if (c && idxs.length) sync.push({ card: c, correct: idxs.every((i) => ps.q[i].chosen === ps.q[i].ans) });
+    });
+  });
+  syncPractice(sync, 6, secs, { total, correct });
+  const pct = Math.round((correct / total) * 100);
+  $("#res").innerHTML = `<div class="card center"><div style="font-size:2.6rem">${pct >= 80 ? "🏆" : pct >= 50 ? "👍" : "💪"}</div>
+    <h1 style="margin:.2rem 0">${correct}/${total} câu đúng (${pct}%)</h1>
+    <p class="muted">Thời gian: ${fmtSecs(secs)}. Kéo xuống xem đáp án và giải thích từng câu.</p>
+    <div class="row" style="justify-content:center"><button class="primary" id="again">Làm đề khác</button><button id="home">Về trang chủ</button></div></div>`;
+  $("#again").addEventListener("click", () => go("#/practice"));
+  $("#home").addEventListener("click", () => go("#/"));
+  $("#submit").remove();
+  window.scrollTo(0, 0);
+}
+
+// Gửi kết quả: từ đã học mà sai -> quên (ôn sớm), đúng -> tính là nhớ; từ chưa học thì không tạo tiến độ
+function syncPractice(items, part, secs, summary) {
+  const total = summary ? summary.total : items.length;
+  const correct = summary ? summary.correct : items.filter((x) => x.correct).length;
+  items.forEach((it) => {
+    if (!it.card || !S.prog.has(it.card.id)) return;
+    api("/api/review", "POST", { word_id: it.card.id, grade: it.correct ? 3 : 1, mode: "part" + part, ms: null })
+      .then((d) => { S.prog.set(it.card.id, d.progress); S.today = d.today; }).catch(() => {});
+  });
+  api("/api/practice", "POST", { part, total, correct, secs }).catch(() => {});
 }
 
 // ======================= Khởi động =======================

@@ -1,0 +1,124 @@
+{
+  "passages": [
+    {
+      "kind": "E-mail",
+      "head": "To: All Staff\nFrom: Linda Park, Office Manager\nSubject: Change of meeting time",
+      "text": "Dear colleagues,\n\nDue to a scheduling conflict, tomorrow's quarterly meeting will now {1} at 3:00 p.m. instead of 10:00 a.m. Please {2} your calendars accordingly. We apologize for any inconvenience this may cause. {3} The agenda is attached to this e-mail, and a copy will also be available {4} the front desk.\n\nLinda Park",
+      "q": [
+        { "o": ["commence", "commencing", "commences", "commencement"], "a": 0, "why": "Sau “will now” cần động từ nguyên mẫu: will commence (bắt đầu)." },
+        { "o": ["adjust", "appoint", "convene", "deduct"], "a": 0, "why": "adjust your calendars = điều chỉnh lịch của bạn. appoint = bổ nhiệm, convene = họp, deduct = khấu trừ." },
+        { "o": ["Please let me know if you are unable to attend at the new time.", "Last month's meeting ran longer than expected.", "The conference room is being repainted this week.", "Our sales figures rose sharply in the last quarter."], "a": 0, "why": "Câu chèn phải nối mạch với việc đổi giờ họp và mời xác nhận tham dự; các câu còn lại không liên quan." },
+        { "o": ["at", "on", "to", "for"], "a": 0, "why": "available at the front desk (tại quầy lễ tân) — giới từ chỉ nơi chốn." }
+      ],
+      "w": ["commence", "adjust"]
+    },
+    {
+      "kind": "Notice",
+      "head": "NOTICE TO ALL EMPLOYEES",
+      "text": "Effective March 1, the company will {1} a new parking policy. Employees who wish to park in the underground garage must {2} for a permit from the personnel office. Permits are issued free of {3}, but a fee of $20 will be charged for any replacement. {4} Vehicles without a valid permit will be towed at the owner's expense.",
+      "q": [
+        { "o": ["adopt", "adapt", "adjourn", "admit"], "a": 0, "why": "adopt a policy = áp dụng/thông qua chính sách. adapt = thích nghi, adjourn = hoãn, admit = thừa nhận." },
+        { "o": ["apply", "allow", "attach", "assure"], "a": 0, "why": "apply for a permit = xin cấp giấy phép (cụm apply for)." },
+        { "o": ["charge", "charter", "chance", "channel"], "a": 0, "why": "Cụm cố định: free of charge = miễn phí." },
+        { "o": ["Please apply before the end of the month to avoid any problems.", "The garage has space for about two hundred cars.", "Our cafeteria offers a discount to permit holders.", "Public transportation passes are available at the front desk."], "a": 0, "why": "Câu sau nói xe không có giấy phép sẽ bị kéo đi, nên câu chèn hợp lý là nhắc đăng ký sớm." }
+      ],
+      "w": ["adopt", "apply", "charge"]
+    },
+    {
+      "kind": "E-mail",
+      "head": "To: Mr. Hanson\nFrom: Customer Service\nSubject: Your order of office chairs",
+      "text": "Dear Mr. Hanson,\n\nThank you for your order of 50 office chairs. Unfortunately, the {1} of your order has been delayed because of a shortage of parts. We now expect it to {2} at your office by June 12. {3}, we will deduct 10 percent from the total amount as a gesture of apology. If you would prefer to {4} the order instead, please contact us before Friday.\n\nSincerely,\nGreenfield Furniture",
+      "q": [
+        { "o": ["delivery", "deliver", "delivered", "delivering"], "a": 0, "why": "“the ___ of your order” cần danh từ: delivery (việc giao hàng)." },
+        { "o": ["arrive", "arrival", "arriving", "arrived"], "a": 0, "why": "expect it to + động từ nguyên mẫu: to arrive." },
+        { "o": ["Therefore", "Nevertheless", "Otherwise", "Instead"], "a": 0, "why": "Giảm giá là kết quả của việc giao chậm → Therefore (vì vậy)." },
+        { "o": ["cancel", "canvass", "capture", "certify"], "a": 0, "why": "cancel the order = hủy đơn hàng." }
+      ],
+      "w": ["delivery", "arrive", "cancel"]
+    },
+    {
+      "kind": "Memo",
+      "head": "MEMO\nTo: Accounting Department\nFrom: Henry Cole, Finance Director",
+      "text": "The company has decided to {1} all financial records. Starting next month, every invoice must be entered in the new software, which can {2} totals automatically and reduce errors. Employees are required to {3} a training session next Tuesday. {4}",
+      "q": [
+        { "o": ["computerize", "computer", "computerized", "computing"], "a": 0, "why": "decided to + động từ nguyên mẫu: computerize (tin học hóa)." },
+        { "o": ["compute", "commute", "compose", "compare"], "a": 0, "why": "compute totals = tính tổng. commute = đi làm đường dài, compose = soạn, compare = so sánh." },
+        { "o": ["attend", "attach", "attain", "attract"], "a": 0, "why": "attend a training session = tham dự buổi đào tạo." },
+        { "o": ["Anyone who is unable to attend should inform me by Friday.", "The old system was installed in 2005.", "The software is available in several languages.", "Our department moved to the third floor last year."], "a": 0, "why": "Câu chèn nối tiếp yêu cầu tham dự buổi đào tạo: ai không thể dự thì báo trước." }
+      ],
+      "w": ["computerize", "compute", "attend"]
+    },
+    {
+      "kind": "Article",
+      "head": "Local Company Expands Overseas",
+      "text": "Greenway Foods announced yesterday that it will {1} a smaller rival in Vietnam next year. The company's chief executive said the decision was based on a careful {2} of the market. “We {3} strong demand for our products in Asia,” she said. The expansion is expected to create 200 new jobs, {4} should help to boost the local economy.",
+      "q": [
+        { "o": ["acquire", "abandon", "adjourn", "attribute"], "a": 0, "why": "acquire a rival = mua lại/thâu tóm đối thủ." },
+        { "o": ["analysis", "analyze", "analytical", "analyzing"], "a": 0, "why": "a careful ___ cần danh từ: analysis (sự phân tích)." },
+        { "o": ["anticipate", "anticipation", "anticipating", "to anticipate"], "a": 0, "why": "Chủ ngữ We, thì hiện tại → động từ chia nguyên mẫu: anticipate (dự đoán)." },
+        { "o": ["which", "what", "who", "whose"], "a": 0, "why": "Đại từ quan hệ thay cho cả mệnh đề/việc tạo việc làm: which should help…" }
+      ],
+      "w": ["acquire", "analysis", "anticipate"]
+    },
+    {
+      "kind": "E-mail",
+      "head": "To: Ms. Chen\nFrom: Billing Department\nSubject: Payment reminder",
+      "text": "Dear Ms. Chen,\n\nThis is a reminder that your {1} of $2,400 is due on October 15. Please make sure the {2} is paid in full to avoid a late fee. You may pay by credit card, by check, or in {3}. If you have already sent the payment, please {4} this message.\n\nThank you for your cooperation.",
+      "q": [
+        { "o": ["bill", "bind", "block", "bond"], "a": 0, "why": "your bill of $2,400 = hóa đơn trị giá 2.400 đô." },
+        { "o": ["amount", "account", "allowance", "assignment"], "a": 0, "why": "the amount is paid in full = số tiền được thanh toán đủ." },
+        { "o": ["cash", "case", "cargo", "carrier"], "a": 0, "why": "pay in cash = trả bằng tiền mặt." },
+        { "o": ["disregard", "disagree", "disappear", "dispute"], "a": 0, "why": "disregard this message = bỏ qua thông báo này (nếu đã thanh toán)." }
+      ],
+      "w": ["bill", "amount", "cash"]
+    },
+    {
+      "kind": "E-mail",
+      "head": "To: Mr. Okada\nFrom: Human Resources\nSubject: Interview invitation",
+      "text": "Dear Mr. Okada,\n\nThank you for your {1} for the sales manager position. After reviewing all {2}, the committee has decided to invite you for an interview on Monday at 9 a.m. Please bring a copy of your résumé and any relevant {3}. Please let us know whether you will be able to {4} at that time.\n\nBest regards,\nTanaka Trading",
+      "q": [
+        { "o": ["application", "applicant", "apply", "applying"], "a": 0, "why": "your ___ cần danh từ chỉ vật: application (đơn xin việc). applicant là người nộp đơn." },
+        { "o": ["candidates", "candidacy", "candidate", "candidating"], "a": 0, "why": "all + danh từ số nhiều: all candidates (tất cả ứng viên)." },
+        { "o": ["certificates", "certify", "certified", "certifying"], "a": 0, "why": "relevant ___ cần danh từ số nhiều: certificates (giấy chứng nhận)." },
+        { "o": ["attend", "attention", "attendance", "attendant"], "a": 0, "why": "be able to + động từ nguyên mẫu: attend (có mặt, tham dự)." }
+      ],
+      "w": ["application", "candidate", "certificate", "attend"]
+    },
+    {
+      "kind": "Notice",
+      "head": "15th Annual Marketing Conference — Grand Hotel, May 3–5",
+      "text": "Participants are advised to {1} their rooms early because space is limited. A {2} fee of $50 will apply to any booking canceled after April 1. Hotel {3} is available at a special rate for conference guests. Please contact the organizer for {4} information.",
+      "q": [
+        { "o": ["book", "borrow", "bind", "boost"], "a": 0, "why": "book a room = đặt phòng." },
+        { "o": ["cancellation", "cancel", "cancelled", "canceling"], "a": 0, "why": "Danh từ bổ nghĩa cho fee: cancellation fee (phí hủy)." },
+        { "o": ["accommodation", "accommodate", "accommodating", "accommodated"], "a": 0, "why": "Hotel ___ is available: cần danh từ → accommodation (chỗ ở)." },
+        { "o": ["additional", "addition", "additionally", "add"], "a": 0, "why": "Tính từ đứng trước danh từ information: additional (bổ sung)." }
+      ],
+      "w": ["book", "cancellation", "accommodation", "additional"]
+    },
+    {
+      "kind": "E-mail",
+      "head": "To: Ms. Reyes\nFrom: Customer Care\nSubject: Your printer",
+      "text": "Dear Ms. Reyes,\n\nWe are sorry to hear that the printer you purchased was {1} when it arrived. Our records show that it is covered by a one-year {2}, so we will gladly replace it at no cost. Please return the printer in its original {3}. A replacement will be sent to you as soon as we receive it. We {4} for the inconvenience.\n\nSincerely,\nTechWorld",
+      "q": [
+        { "o": ["defective", "defect", "defectively", "defecting"], "a": 0, "why": "was + tính từ: defective (bị lỗi)." },
+        { "o": ["warranty", "warrant", "warranted", "warranting"], "a": 0, "why": "a one-year warranty = bảo hành một năm (danh từ sau tính từ)." },
+        { "o": ["container", "contain", "containing", "contained"], "a": 0, "why": "original ___ cần danh từ: container (thùng/hộp đựng)." },
+        { "o": ["apologize", "apology", "apologetic", "apologizing"], "a": 0, "why": "Chủ ngữ We cần động từ chia: apologize (xin lỗi)." }
+      ],
+      "w": ["defective", "container"]
+    },
+    {
+      "kind": "Memo",
+      "head": "MEMO\nTo: All Department Heads\nFrom: Finance Committee",
+      "text": "Due to rising costs, the finance committee has decided to {1} the travel budget by 15 percent. All department heads should {2} their spending needs and send a report by Friday. Requests for additional funds will be {3} only in special cases. Employees who do not {4} with the new rules will be reminded by their supervisors.",
+      "q": [
+        { "o": ["cut", "cast", "case", "catch"], "a": 0, "why": "cut the budget by 15 percent = cắt giảm ngân sách 15%." },
+        { "o": ["assess", "assume", "assist", "assign"], "a": 0, "why": "assess spending needs = đánh giá nhu cầu chi tiêu." },
+        { "o": ["approved", "approve", "approving", "approval"], "a": 0, "why": "will be + quá khứ phân từ (bị động): approved (được duyệt)." },
+        { "o": ["comply", "compose", "compound", "comprise"], "a": 0, "why": "comply with the rules = tuân thủ quy định (cụm comply with)." }
+      ],
+      "w": ["cut", "assess", "approve", "comply"]
+    }
+  ]
+}

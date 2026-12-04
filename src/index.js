@@ -155,7 +155,7 @@ app.get("/api/stats", requireUser, async (c) => {
   const u = c.get("user");
   const now = Date.now();
   const since = dayKey(now - 59 * DAY);
-  const [daily, hard, totals] = await Promise.all([
+  const [daily, hard, totals, practice] = await Promise.all([
     c.env.DB.prepare("SELECT day, reviews, correct, new_count FROM daily WHERE user_id = ? AND day >= ? ORDER BY day")
       .bind(u.id, since).all(),
     c.env.DB.prepare(
@@ -165,6 +165,8 @@ app.get("/api/stats", requireUser, async (c) => {
     c.env.DB.prepare(
       "SELECT COALESCE(SUM(reviews),0) AS reviews, COALESCE(SUM(correct),0) AS correct, COUNT(*) AS days FROM daily WHERE user_id = ?"
     ).bind(u.id).first(),
+    c.env.DB.prepare("SELECT ts, part, total, correct, secs FROM practice_sets WHERE user_id = ? ORDER BY ts DESC LIMIT 10")
+      .bind(u.id).all(),
   ]);
 
   // Chuỗi ngày học liên tiếp (tính cả khi hôm nay chưa học thì vẫn giữ chuỗi từ hôm qua)
@@ -174,7 +176,19 @@ app.get("/api/stats", requireUser, async (c) => {
   if (!active.has(dayKey(t))) t -= DAY;
   while (active.has(dayKey(t))) { streak++; t -= DAY; }
 
-  return c.json({ daily: daily.results, hardest: hard.results, totals, streak });
+  return c.json({ daily: daily.results, hardest: hard.results, totals, streak, practice: practice.results });
+});
+
+app.post("/api/practice", requireUser, async (c) => {
+  const u = c.get("user");
+  const b = await c.req.json().catch(() => ({}));
+  const part = Number(b.part), total = Number(b.total), correct = Number(b.correct);
+  const secs = Number.isFinite(Number(b.secs)) ? Math.max(0, Math.min(86400, Math.round(Number(b.secs)))) : null;
+  if (![5, 6].includes(part) || !Number.isInteger(total) || total < 1 || total > 100 || !Number.isInteger(correct) || correct < 0 || correct > total)
+    return c.json({ error: "Dữ liệu không hợp lệ" }, 400);
+  await c.env.DB.prepare("INSERT INTO practice_sets (user_id, ts, part, total, correct, secs) VALUES (?, ?, ?, ?, ?, ?)")
+    .bind(u.id, Date.now(), part, total, correct, secs).run();
+  return c.json({ ok: true });
 });
 
 app.put("/api/settings", requireUser, async (c) => {
