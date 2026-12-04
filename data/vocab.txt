@@ -1,0 +1,626 @@
+# Định dạng:  từ | loại từ | nghĩa tiếng Việt | câu ví dụ (từ cần học đặt trong [[ ]]) | dịch câu ví dụ
+# Dòng bắt đầu bằng "+" là cụm từ gắn với từ ngay phía trên:  +cụm từ | nghĩa
+# Các dòng cùng từ liên tiếp (khác loại từ) sẽ được gộp thành 1 thẻ.
+# QUAN TRỌNG: chỉ được THÊM từ mới vào CUỐI file, không đổi thứ tự, vì tiến độ học lưu theo thứ tự thẻ.
+# Nguồn: 1200vocab++ (trang 221-230, mục 1-440)
+
+# ===== Trang 221 =====
+abandon | v | từ bỏ, bỏ | The company decided to [[abandon]] the project because of rising costs. | Công ty quyết định từ bỏ dự án vì chi phí tăng cao.
+abandonment | n | sự bỏ rơi, tình trạng ruồng bỏ | The [[abandonment]] of the old factory left many workers unemployed. | Việc bỏ hoang nhà máy cũ khiến nhiều công nhân thất nghiệp.
+abeyance | n | sự đình chỉ, hoãn lại | The plan has been held in [[abeyance]] until funding is approved. | Kế hoạch bị đình chỉ cho đến khi nguồn vốn được duyệt.
+abide | v | tôn trọng, tuân theo | All employees must [[abide]] by the safety regulations. | Mọi nhân viên phải tuân theo quy định an toàn.
+able | adj | có năng lực, có tư cách | She is [[able]] to handle several projects at the same time. | Cô ấy có khả năng xử lý nhiều dự án cùng lúc.
+ability | n | khả năng | Candidates must show the [[ability]] to work under pressure. | Ứng viên phải thể hiện được khả năng làm việc dưới áp lực.
+abroad | adv | ở nước ngoài | Many of our clients live [[abroad]]. | Nhiều khách hàng của chúng tôi sống ở nước ngoài.
+abroad | n | nước ngoài
+abrogate | v | hủy bỏ, bãi bỏ | The government voted to [[abrogate]] the outdated trade law. | Chính phủ bỏ phiếu bãi bỏ luật thương mại lỗi thời.
+abrogation | n | sự bãi bỏ, bãi trừ | The [[abrogation]] of the contract surprised both parties. | Việc hủy hợp đồng khiến cả hai bên bất ngờ.
+absence | n | sự vắng mặt, sự thiếu | Her [[absence]] from the meeting was noted by the manager. | Sự vắng mặt của cô ấy trong cuộc họp được quản lý ghi nhận.
+absent | adj | vắng, thiếu | Three staff members were [[absent]] from work yesterday. | Ba nhân viên đã vắng mặt hôm qua.
+absorb | v | nuốt, gộp, tập trung vào | The larger firm plans to [[absorb]] its smaller competitor. | Công ty lớn hơn dự định sáp nhập đối thủ nhỏ hơn.
+absorption | n | việc sát nhập, sự nhập chung công ty | The [[absorption]] of the subsidiary was completed in March. | Việc sáp nhập công ty con hoàn tất vào tháng Ba.
+abstract | n | bản tóm tắt | Please submit an [[abstract]] of your report by Friday. | Vui lòng nộp bản tóm tắt báo cáo trước thứ Sáu.
+abuse | v | lạm dụng | Employees should not [[abuse]] their access to company data. | Nhân viên không được lạm dụng quyền truy cập dữ liệu công ty.
+abuse | n | sự lạm dụng
+accede | v | đồng ý, tán thành | The board refused to [[accede]] to the union's demands. | Hội đồng từ chối đồng ý với yêu cầu của công đoàn.
+accelerate | v | thúc mau, giục gấp | The new software will [[accelerate]] the payment process. | Phần mềm mới sẽ đẩy nhanh quy trình thanh toán.
+accept | v | chấp thuận | We are happy to [[accept]] your job offer. | Chúng tôi vui lòng chấp nhận lời mời làm việc của bạn.
+acceptable | adj | có thể chấp nhận | The quality of the product is not [[acceptable]]. | Chất lượng sản phẩm không thể chấp nhận được.
+acceptance | n | sự tán thành | Her [[acceptance]] of the position was announced today. | Việc cô ấy nhận vị trí được thông báo hôm nay.
+access | n | tiếp cận | Employees need a badge to gain [[access]] to the server room. | Nhân viên cần thẻ để vào phòng máy chủ.
+accessible | adj | có thể tiếp cận được, tới được | The new office is [[accessible]] by public transportation. | Văn phòng mới có thể đến bằng phương tiện công cộng.
+accommodate | v | thích ứng, điều tiết, thích nghi | The hotel can [[accommodate]] up to 300 guests. | Khách sạn có thể chứa tới 300 khách.
+accommodation | n | sự hòa giải, dàn xếp, thích nghi | The price includes [[accommodation]] and daily breakfast. | Giá đã bao gồm chỗ ở và bữa sáng hằng ngày.
++accommodation address | địa chỉ tạm trú
++accommodation bill | hư phiếu, hối phiếu khống
+accordance | n | sự phù hợp, sự theo đúng | The work was completed in [[accordance]] with the contract. | Công việc được hoàn thành đúng theo hợp đồng.
+accordingly | adv | theo đó | Please review the schedule and plan [[accordingly]]. | Vui lòng xem lịch và lên kế hoạch cho phù hợp.
+account | n | bản quyết toán, kê khai | Please check your [[account]] balance before making a purchase. | Vui lòng kiểm tra số dư tài khoản trước khi mua hàng.
+account | v | quyết toán, kê khai
+accumulate | v | chồng chất, tích lũy | Interest will [[accumulate]] on the unpaid balance. | Tiền lãi sẽ tích lũy trên số dư chưa thanh toán.
+accurate | adj | đúng đắn, chính xác | Make sure the figures in the report are [[accurate]]. | Hãy đảm bảo các số liệu trong báo cáo là chính xác.
+achieve | v | đạt được | The team worked hard to [[achieve]] its sales target. | Đội đã làm việc chăm chỉ để đạt chỉ tiêu doanh số.
+acquire | v | thu được, giành được | The corporation plans to [[acquire]] two local firms next year. | Tập đoàn dự định mua lại hai công ty địa phương vào năm sau.
+active | adj | linh lợi, chủ động | She is an [[active]] member of the marketing committee. | Cô ấy là thành viên tích cực của ủy ban tiếp thị.
+adapt | v | thích hợp, thích nghi | Employees must [[adapt]] quickly to the new system. | Nhân viên phải thích nghi nhanh với hệ thống mới.
+additional | adj | thêm vào, phụ vào, tăng thêm | [[Additional]] fees may apply for overnight delivery. | Có thể phát sinh phụ phí khi giao hàng qua đêm.
+adequate | adj | thỏa đáng, tương xứng | The office does not have [[adequate]] storage space. | Văn phòng không có đủ chỗ chứa đồ.
+adhere | v | bám chặt vào, tôn trọng | All staff must [[adhere]] to the company dress code. | Mọi nhân viên phải tuân thủ quy định trang phục.
+adjourn | v | dời lại, hoãn lại | The chairman decided to [[adjourn]] the meeting until Monday. | Chủ tịch quyết định hoãn cuộc họp đến thứ Hai.
+adjust | v | điều chỉnh, dàn xếp | You can [[adjust]] the height of the chair with this lever. | Bạn có thể điều chỉnh độ cao ghế bằng cần gạt này.
+adjustment | n | việc điều chỉnh | The manager made a small [[adjustment]] to the budget. | Quản lý đã điều chỉnh nhỏ ngân sách.
+admit | v | thừa nhận, thú nhận | He had to [[admit]] that the schedule was unrealistic. | Anh ấy phải thừa nhận rằng lịch trình không thực tế.
+adopt | v | chấp nhận, thông qua | The company will [[adopt]] a new recycling policy next month. | Công ty sẽ áp dụng chính sách tái chế mới vào tháng sau.
+advance | v | cải tiến | Technology will continue to [[advance]] in the coming years. | Công nghệ sẽ tiếp tục tiến bộ trong những năm tới.
+advance | n | sự đặt tiền trước
+advantage | n | lợi thế | Fluency in English is a great [[advantage]] in international business. | Thông thạo tiếng Anh là một lợi thế lớn trong kinh doanh quốc tế.
+advertise | v | quảng cáo | We plan to [[advertise]] the new product on television. | Chúng tôi dự định quảng cáo sản phẩm mới trên truyền hình.
+advertisement | n | mẫu quảng cáo | I saw your [[advertisement]] in yesterday's newspaper. | Tôi đã thấy quảng cáo của bạn trên báo hôm qua.
+advice | n | hướng dẫn, giấy báo | The consultant gave us useful [[advice]] on reducing costs. | Chuyên gia tư vấn cho chúng tôi lời khuyên hữu ích để giảm chi phí.
+advisable | adj | thích hợp | It is [[advisable]] to book flights well in advance. | Nên đặt vé máy bay trước thật sớm.
+advise | v | khuyên | I would [[advise]] you to check the contract carefully. | Tôi khuyên bạn nên kiểm tra kỹ hợp đồng.
+advocate | v | biện hộ, tán thành | Several board members [[advocate]] a more flexible work policy. | Một số thành viên hội đồng ủng hộ chính sách làm việc linh hoạt hơn.
+affiliate | v | gia nhập, liên kết | The clinic decided to [[affiliate]] with the city hospital. | Phòng khám quyết định liên kết với bệnh viện thành phố.
+affiliation | n | chi nhánh | Please state your company [[affiliation]] on the form. | Vui lòng ghi rõ đơn vị công tác của bạn vào mẫu đơn.
+affirmative | adj | khẳng định, quả quyết | We received an [[affirmative]] reply from the client. | Chúng tôi nhận được phản hồi đồng ý từ khách hàng.
+
+# ===== Trang 222 =====
+afford | v | có thể, đủ sức, khả năng | The company cannot [[afford]] to lose its best employees. | Công ty không thể để mất những nhân viên giỏi nhất.
+agency | n | đại lý | She works for an advertising [[agency]] downtown. | Cô ấy làm việc cho một công ty quảng cáo ở trung tâm.
+agent | n | người đại lý | Please contact your travel [[agent]] to change the booking. | Vui lòng liên hệ đại lý du lịch để đổi đặt chỗ.
+aggregate | n | khối, toàn bộ, tổng số | The [[aggregate]] sales for the quarter exceeded expectations. | Tổng doanh số của quý vượt kỳ vọng.
+aggregate | adj | tập hợp lại, gộp chung, toàn thể
+aggregate | v | tập hợp lại, kết hợp lại
+agree | v | đồng ý, chấp nhận | Both parties [[agree]] to the terms of the contract. | Cả hai bên đồng ý với các điều khoản hợp đồng.
+agreement | n | hợp đồng, hiệp định, giao kèo | The two companies signed a trade [[agreement]] last week. | Hai công ty đã ký hiệp định thương mại tuần trước.
+aim | n | mục tiêu | The [[aim]] of the training is to improve customer service. | Mục tiêu của khóa đào tạo là cải thiện dịch vụ khách hàng.
+aim | v | nhắm, tập trung vào
+allocate | v | phân bổ, cấp cho | The manager will [[allocate]] funds to each department. | Quản lý sẽ phân bổ ngân sách cho từng phòng ban.
+allocation | n | sự phân bổ, sự cấp cho số tiền chỉ định vào việc gì | The [[allocation]] of resources is reviewed every quarter. | Việc phân bổ nguồn lực được xem xét mỗi quý.
+allow | v | cho phép, chấp nhận | Company policy does not [[allow]] personal calls during work hours. | Chính sách công ty không cho phép gọi điện cá nhân trong giờ làm.
+allowance | n | tiền trợ cấp | Employees receive a travel [[allowance]] for business trips. | Nhân viên nhận trợ cấp đi lại cho các chuyến công tác.
+alter | v | thay đổi, sửa đổi | We had to [[alter]] the design to meet safety standards. | Chúng tôi phải sửa thiết kế để đạt tiêu chuẩn an toàn.
+alteration | n | sự thay đổi | The tailor will make the [[alteration]] by Tuesday. | Thợ may sẽ sửa xong trước thứ Ba.
+alternative | n | sự lựa chọn một trong hai | Do you have an [[alternative]] to the original proposal? | Bạn có phương án thay thế cho đề xuất ban đầu không?
+alternative | adj | thay phiên nhau
+amend | v | cải thiện, bổ sung | The board voted to [[amend]] the company's regulations. | Hội đồng bỏ phiếu sửa đổi quy chế công ty.
+amendment | n | sự sửa đổi, bổ sung | An [[amendment]] to the contract must be signed by both sides. | Phụ lục sửa đổi hợp đồng phải được hai bên ký.
+amount | n | tổng số, một lượng đáng kể | A large [[amount]] of money was invested in the new plant. | Một khoản tiền lớn đã được đầu tư vào nhà máy mới.
+amount | v | lên tới, lên đến
+analysis | n | sự phân tích, bài phân tích | The [[analysis]] shows a steady increase in online sales. | Phân tích cho thấy doanh số trực tuyến tăng đều.
+announce | v | tuyên bố, báo | The CEO will [[announce]] the merger at tomorrow's meeting. | Tổng giám đốc sẽ công bố vụ sáp nhập trong cuộc họp ngày mai.
+announcement | n | lời công bố, giấy báo | The [[announcement]] was made at the end of the conference. | Thông báo được đưa ra vào cuối hội nghị.
+annual | adj | thường niên | The [[annual]] report will be published in April. | Báo cáo thường niên sẽ được công bố vào tháng Tư.
+answer | n | thư trả lời, sự trả lời | We are still waiting for an [[answer]] from the supplier. | Chúng tôi vẫn đang chờ câu trả lời từ nhà cung cấp.
+anticipate | v | liệu trước, đoán trước | We [[anticipate]] a rise in demand during the holiday season. | Chúng tôi dự đoán nhu cầu sẽ tăng vào mùa lễ.
+anticipation | n | sự đoán trước, sự dự tính, sự mong đợi | In [[anticipation]] of heavy traffic, the event starts earlier. | Do dự đoán giao thông đông đúc, sự kiện bắt đầu sớm hơn.
+apology | n | lời xin lỗi, tạ lỗi | Please accept our [[apology]] for the delay. | Xin vui lòng nhận lời xin lỗi của chúng tôi vì sự chậm trễ.
+appealing | adj | lôi cuốn | The new packaging is more [[appealing]] to young customers. | Bao bì mới hấp dẫn khách hàng trẻ hơn.
+appear | v | xuất hiện, có vẻ | An error message may [[appear]] if the file is too large. | Thông báo lỗi có thể xuất hiện nếu tập tin quá lớn.
+application | n | đơn xin | Your [[application]] must be received by the end of the month. | Đơn của bạn phải được nhận trước cuối tháng.
+apply | v | áp dụng | You can [[apply]] for the position online. | Bạn có thể nộp đơn ứng tuyển trực tuyến.
+appoint | v | bổ nhiệm, chọn, chỉ định | The board will [[appoint]] a new director next week. | Hội đồng sẽ bổ nhiệm giám đốc mới vào tuần sau.
+appointment | n | sự bổ nhiệm | I have an [[appointment]] with the client at three o'clock. | Tôi có cuộc hẹn với khách hàng lúc ba giờ.
+appraisal | n | sự đánh giá | Each employee receives a performance [[appraisal]] every year. | Mỗi nhân viên được đánh giá hiệu suất hằng năm.
+appraise | v | định giá, đánh giá | An expert will [[appraise]] the value of the property. | Một chuyên gia sẽ định giá bất động sản.
+appreciate | v | cảm kích, đánh giá cao | We [[appreciate]] your prompt reply. | Chúng tôi trân trọng phản hồi nhanh chóng của bạn.
+appreciation | n | sự tăng giá | The [[appreciation]] of the yen affected exports. | Việc đồng yên tăng giá ảnh hưởng đến xuất khẩu.
+approach | v | đến gần, tiếp cận | Please do not [[approach]] the machine while it is running. | Vui lòng không lại gần máy khi đang hoạt động.
+approach | n | tiếp cận, tiếp xúc đề đặt vấn đề | We need a new [[approach]] to attract more customers. | Chúng ta cần cách tiếp cận mới để thu hút thêm khách hàng.
+approval | n | sự tán thành, phê chuẩn | The plan is waiting for final [[approval]] from the board. | Kế hoạch đang chờ hội đồng phê duyệt cuối cùng.
+approve | v | tán thành, chấp thuận | The manager must [[approve]] all travel expenses. | Quản lý phải duyệt mọi chi phí đi lại.
+arbitrate | v | phân xử | A neutral party will [[arbitrate]] the dispute. | Một bên trung lập sẽ phân xử tranh chấp.
+arbitration | n | sự phân xử | The two firms agreed to settle the matter through [[arbitration]]. | Hai công ty đồng ý giải quyết vụ việc qua trọng tài.
+argue | v | bàn cãi, thuyết phục | Some analysts [[argue]] that prices will continue to fall. | Một số nhà phân tích cho rằng giá sẽ tiếp tục giảm.
+argument | n | sự tranh cãi, cuộc tranh luận | His [[argument]] for expanding overseas was convincing. | Lập luận của anh ấy về việc mở rộng ra nước ngoài rất thuyết phục.
+arise | v | nảy sinh, xảy ra | Please call me if any problems [[arise]]. | Hãy gọi cho tôi nếu có vấn đề phát sinh.
+arrange | v | thu xếp | Could you [[arrange]] a meeting with the director? | Bạn có thể sắp xếp một cuộc họp với giám đốc không?
+arrangement | n | sự sắp xếp, lên lịch | The [[arrangement]] of the furniture makes the room look spacious. | Cách sắp xếp đồ đạc khiến căn phòng trông rộng rãi.
+arrival | n | chuyến hàng mới đến | The [[arrival]] of the new shipment was delayed by the storm. | Lô hàng mới đến chậm vì bão.
+arrive | v | đi đến, đạt tới | The delegates will [[arrive]] at the airport at noon. | Các đại biểu sẽ đến sân bay vào buổi trưa.
+article | n | điều mục, điều khoản, sản phẩm | I read an interesting [[article]] about renewable energy. | Tôi đã đọc một bài báo thú vị về năng lượng tái tạo.
+ascertain | v | biết chắc, xác định | We must [[ascertain]] the cause of the problem first. | Trước hết chúng ta phải xác định nguyên nhân của vấn đề.
+ask | v | yêu cầu, hỏi | Please [[ask]] the receptionist if you need help. | Vui lòng hỏi lễ tân nếu bạn cần giúp đỡ.
+assemble | v | tập hợp, thu thập | Workers [[assemble]] the parts on the production line. | Công nhân lắp ráp các bộ phận trên dây chuyền.
+assess | v | định giá, ước định | The committee will [[assess]] each proposal carefully. | Ủy ban sẽ đánh giá kỹ từng đề xuất.
+assessment | n | sự định giá, định mức tiền thuế | The inspector completed a safety [[assessment]] of the building. | Thanh tra đã hoàn tất đánh giá an toàn của tòa nhà.
+
+# ===== Trang 223 =====
+asset | n | tài sản, người hữu dụng | Our employees are the company's greatest [[asset]]. | Nhân viên là tài sản lớn nhất của công ty.
+assign | v | chuyển nhượng, bổ dụng | The supervisor will [[assign]] tasks to each team member. | Giám sát sẽ giao việc cho từng thành viên.
+assignment | n | nhiệm vụ, phân công, sự phân phối | Your first [[assignment]] is to review the sales figures. | Nhiệm vụ đầu tiên của bạn là xem lại số liệu bán hàng.
+assist | v | giúp | A volunteer will [[assist]] visitors at the registration desk. | Một tình nguyện viên sẽ hỗ trợ khách tại quầy đăng ký.
+assistant | n | phó, trợ lí, người phụ giúp | The office [[assistant]] ordered new supplies. | Trợ lý văn phòng đã đặt vật tư mới.
+associate | n | cộng tác, liên hợp | She is an [[associate]] at a large law firm. | Cô ấy là cộng sự tại một công ty luật lớn.
+associate | adj | phụ, trợ, cộng tác, kết giao
+association | n | hội, liên hiệp, sự kết hợp | He is a member of the local trade [[association]]. | Anh ấy là thành viên của hiệp hội thương mại địa phương.
+assume | v | mang, đảm đương, gánh vác, chịu trách nhiệm | I [[assume]] that the report has already been sent. | Tôi cho rằng báo cáo đã được gửi rồi.
+assumption | n | sự thừa nhận, sự cho rằng, điều giả thiết | The forecast is based on the [[assumption]] that prices remain stable. | Dự báo dựa trên giả định giá cả ổn định.
+assurance | n | sự chắc chắn, tin chắc | The manager gave us [[assurance]] that the order would arrive on time. | Quản lý cam đoan với chúng tôi đơn hàng sẽ đến đúng hạn.
+assure | v | chắc chắn, cam đoan | We can [[assure]] you that the product is safe. | Chúng tôi có thể đảm bảo với bạn rằng sản phẩm an toàn.
+attach | v | đính kèm, tịch biên | Please [[attach]] your résumé to the e-mail. | Vui lòng đính kèm sơ yếu lý lịch vào email.
+attachment | n | gắn, trói buộc | The [[attachment]] contains the revised schedule. | Tập tin đính kèm chứa lịch trình đã sửa.
+attain | v | đạt được, giành được | She worked hard to [[attain]] her professional goals. | Cô ấy làm việc chăm chỉ để đạt mục tiêu nghề nghiệp.
+attempt | v | cố gắng chiếm lấy, sự cố gắng, sự xâm phạm | This is the third [[attempt]] to repair the machine. | Đây là lần thứ ba cố gắng sửa chiếc máy.
+attempt | n | sự cố gắng
+attend | v | dự, có mặt | Over 200 people will [[attend]] the annual conference. | Hơn 200 người sẽ tham dự hội nghị thường niên.
+attention | n | sự chú ý, sự chăm sóc | Please pay close [[attention]] to the safety instructions. | Vui lòng chú ý kỹ hướng dẫn an toàn.
+attract | v | lôi cuốn, thu hút | The sale is expected to [[attract]] many new customers. | Đợt giảm giá dự kiến thu hút nhiều khách hàng mới.
+attractive | adj | hấp dẫn | The company offers an [[attractive]] benefits package. | Công ty đưa ra gói phúc lợi hấp dẫn.
+attribute | v | chỉ định, cho là do (attribute to) | Analysts [[attribute]] the growth to lower costs. | Các nhà phân tích cho rằng tăng trưởng là nhờ chi phí giảm.
+auction | n | bán đấu giá | The painting will be sold at [[auction]] next week. | Bức tranh sẽ được bán đấu giá vào tuần sau.
+auction | v | bán đấu giá
+authorize | v | cho quyền, phê chuẩn | Only the manager can [[authorize]] overtime payments. | Chỉ quản lý mới có thể cho phép chi trả làm thêm giờ.
+available | adj | có sẵn | Is Ms. Lee [[available]] for a meeting this afternoon? | Cô Lee có rảnh họp chiều nay không?
+availability | n | sự có hiệu lực, tình trạng hàng sẵn có | Please check the [[availability]] of the meeting room. | Vui lòng kiểm tra xem phòng họp còn trống không.
+bid | n | sự trả giá, bỏ thầu, hồ sơ dự thầu | Three companies submitted a [[bid]] for the construction contract. | Ba công ty đã nộp hồ sơ dự thầu hợp đồng xây dựng.
+bid | v | đặt giá, thầu, mời chào, công bố
+bill | n | hoá đơn | The [[bill]] must be paid within thirty days. | Hóa đơn phải được thanh toán trong vòng ba mươi ngày.
+bill | v | đăng lên quảng cáo, dán quảng cáo
++bill of entry | giấy khai hải quan
++bill of exchange | hối phiếu
++bill of lading (B/L) | hóa đơn vận tải
+bind | v | ràng buộc | The contract will [[bind]] both parties for three years. | Hợp đồng sẽ ràng buộc cả hai bên trong ba năm.
+black | adj | ảm đạm, vô vọng | Economists described the outlook for the industry as [[black]]. | Các nhà kinh tế mô tả triển vọng ngành là ảm đạm.
+black | v | che giấu đi, ỉm đi
+blank | adj | khuyết, trống | Please leave this section [[blank]]. | Vui lòng để trống phần này.
+blank | n | chỗ trống
++a blank cheque | séc để trống
++a blank receipt | phiếu thu ký trống
+block | n | khối nhà | The company's headquarters occupies an entire [[block]] downtown. | Trụ sở công ty chiếm trọn một khu phố ở trung tâm.
+block | v | ngăn, chặn, khóa
+bond | n | chứng khoán, trái phiếu | She invested her savings in a government [[bond]]. | Cô ấy đầu tư tiền tiết kiệm vào trái phiếu chính phủ.
+bond | v | gửi hàng vào kho
+book | v | ghi tên vào sổ, đăng kí, đặt phòng | You should [[book]] your hotel room early. | Bạn nên đặt phòng khách sạn sớm.
+book | n | sách, sổ sách kế toán
++bookkeeper | người giữ sổ sách
++bookkeeping | công việc kế toán
++booklet | sách nhỏ quảng cáo
+boom | n | sự tăng vọt, phát triển, phất lên trong kinh doanh, vọt giá | The housing [[boom]] lasted for nearly a decade. | Cơn sốt nhà đất kéo dài gần một thập kỷ.
+boom | v | tăng vọt, phát triển
+boost | n | sự nâng giá, thúc đẩy, tăng giá, đẩy | The new advertisement should give a [[boost]] to sales. | Quảng cáo mới sẽ thúc đẩy doanh số.
+boost | v | nâng giá, thúc đẩy, đẩy
+borrow | v | vay mượn | You can [[borrow]] up to five books at a time. | Bạn có thể mượn tối đa năm cuốn sách một lần.
+bottom | n | phần dưới cùng | Please sign your name at the [[bottom]] of the page. | Vui lòng ký tên ở cuối trang.
+bottom | v | tụt xuống mức thấp nhất
+bound | adj | đi hướng về | The train is [[bound]] for Boston. | Chuyến tàu đang đi về hướng Boston.
+boycott | v | tẩy chay | Customers threatened to [[boycott]] the company's products. | Khách hàng dọa tẩy chay sản phẩm của công ty.
+boycott | n | sự tẩy chay, bài xích
+
+# ===== Trang 224 =====
+branch | n | chi nhánh | The bank will open a new [[branch]] downtown. | Ngân hàng sẽ mở một chi nhánh mới ở trung tâm.
+branch | v | phân hãng
+brand | n | nhãn mác, loại hàng | This [[brand]] is popular among young consumers. | Thương hiệu này được người tiêu dùng trẻ ưa chuộng.
+brand | v | đóng nhãn
+breach | n | sự vi phạm hợp đồng, phạm hợp đồng | Late delivery is a [[breach]] of contract. | Giao hàng trễ là vi phạm hợp đồng.
+breach | v | vi phạm hợp đồng
+break | v | cắt đứt, hủy, phá hợp đồng | Do not [[break]] the seal until you are ready to use the product. | Đừng bóc niêm phong cho đến khi bạn sẵn sàng dùng sản phẩm.
+bribe | n | tiền đút lót, việc hối lộ | It is illegal to offer a [[bribe]] to a public official. | Đưa hối lộ cho công chức là bất hợp pháp.
+bribe | v | hối lộ
+bridge | n | cầu | The new [[bridge]] will reduce travel time significantly. | Cây cầu mới sẽ giảm đáng kể thời gian đi lại.
+bridge | v | xây cầu, vắt ngang, vượt qua, thuyết phục
+brief | n | bản tóm tắt | The lawyer submitted a [[brief]] to the court. | Luật sư đã nộp bản tóm tắt cho tòa.
+brief | v | tóm tắt lại, lập hồ sơ
+bring | v | mang lại | Please [[bring]] your ID to the interview. | Vui lòng mang theo giấy tờ tùy thân đến buổi phỏng vấn.
+brisk | adj | phát đạt | Sales were [[brisk]] during the holiday weekend. | Doanh số rất tốt trong dịp cuối tuần lễ.
+broker | n | người môi giới, công ty môi giới | A real estate [[broker]] helped us find the office. | Một nhà môi giới bất động sản đã giúp chúng tôi tìm văn phòng.
+budget | n | ngân quỹ | The marketing [[budget]] has been cut by ten percent. | Ngân sách tiếp thị đã bị cắt giảm mười phần trăm.
+budget | v | ghi vào ngân sách, dự thảo ngân sách
++budgetary resources | nguồn ngân quỹ
++a budgetary surplus | thặng dư ngân sách
+burden | v | đè nặng lên, gánh chịu | The new tax will [[burden]] small businesses. | Loại thuế mới sẽ đè nặng lên các doanh nghiệp nhỏ.
+burden | n | gánh nặng
+business | n | việc kinh doanh | She started her own [[business]] last year. | Cô ấy đã mở doanh nghiệp riêng vào năm ngoái.
+buy | n | vật mua | That printer was a good [[buy]]. | Chiếc máy in đó là một món mua hời.
+buy | v | mua
++buyers' market | thị trường của người mua (tình trạng cung nhiều, cầu ít)
+calculate | v | tính toán | Please [[calculate]] the total cost of the project. | Vui lòng tính tổng chi phí của dự án.
+calculation | n | việc tính toán, sự cân nhắc | According to my [[calculation]], we will break even in June. | Theo tính toán của tôi, chúng ta sẽ hòa vốn vào tháng Sáu.
+cancel | v | hủy bỏ | We had to [[cancel]] the meeting because of the storm. | Chúng tôi phải hủy cuộc họp vì bão.
+cancellation | n | sự hủy bỏ | A [[cancellation]] fee applies to late changes. | Phí hủy được áp dụng cho các thay đổi muộn.
+candidate | n | người xin việc, ứng cử | The [[candidate]] has five years of relevant experience. | Ứng viên có năm năm kinh nghiệm liên quan.
+canvass | v | chào hàng, thăm dò thị trường | Volunteers will [[canvass]] the neighborhood for opinions. | Tình nguyện viên sẽ đi lấy ý kiến người dân trong khu vực.
+capable | adj | có khả năng, có tài, có gan | He is [[capable]] of managing a large team. | Anh ấy có khả năng quản lý một đội lớn.
+capacity | n | dung lượng, năng suất, năng lực | The conference hall has a [[capacity]] of 500 people. | Hội trường có sức chứa 500 người.
+capital | n | vốn, tư bản | The startup needs more [[capital]] to expand. | Công ty khởi nghiệp cần thêm vốn để mở rộng.
++circulating capital | vốn dự tính
++constant capital | vốn bất biến
++fixed capital | vốn cố định
++accumulation of capital | vốn tích lũy
++movements of capital | vốn di động
+capture | v | đoạt được, thu nạp | The new camera can [[capture]] clear images in low light. | Máy ảnh mới có thể chụp ảnh rõ nét khi thiếu sáng.
+care | n | sự quan tâm | Please handle the equipment with [[care]]. | Vui lòng xử lý thiết bị cẩn thận.
+cargo | n | hàng hoá | The ship was carrying a large [[cargo]] of steel. | Con tàu chở một lượng lớn hàng thép.
+carriage | n | phí vận chuyển | The price does not include [[carriage]]. | Giá chưa bao gồm phí vận chuyển.
+carrier | n | hãng vận tải, tàu chuyên chở, người chở hàng | The air [[carrier]] announced new routes to Asia. | Hãng hàng không công bố các tuyến mới đến châu Á.
+carry | v | mang, chở, trữ, vận chuyển | Trucks [[carry]] goods to stores across the region. | Xe tải chở hàng đến các cửa hàng trong khu vực.
+case | n | trường hợp, thùng | In that [[case]], we should postpone the launch. | Trong trường hợp đó, chúng ta nên hoãn ra mắt.
+case | v | đóng gói
+cash | n | tiền mặt | The store only accepts [[cash]]. | Cửa hàng chỉ nhận tiền mặt.
+cash | v | trả tiền mặt, lĩnh tiền mặt
++cash against documents | trả tiền mặt khi giao chứng từ
++cash before delivery | tiền mặt trước khi giao hàng
++cash on delivery | trả tiền lúc nhận hàng
++cash card | thẻ rút tiền
+catalogue | n | bảng liệt kê mục lục, tập giới thiệu mục lục | Please send me your latest [[catalogue]]. | Vui lòng gửi cho tôi danh mục sản phẩm mới nhất.
+catalogue | v | ghi vào mục lục, chia thành loại
+catch | v | bắt được, khai thác, nắm lấy, theo kịp | We had to run to [[catch]] the last train. | Chúng tôi phải chạy để kịp chuyến tàu cuối.
+
+# ===== Trang 225 =====
+category | n | hạng, loại | Each product falls into a different [[category]]. | Mỗi sản phẩm thuộc một danh mục khác nhau.
+cater | v | cung cấp thực phẩm, phục vụ theo yêu cầu | The restaurant can [[cater]] for large events. | Nhà hàng có thể phục vụ tiệc cho các sự kiện lớn.
+cause | n | nguyên nhân, lý do, cớ | The [[cause]] of the delay is still unknown. | Nguyên nhân của sự chậm trễ vẫn chưa rõ.
+cause | v | gây ra, bảo, khiến
+ceiling | n | hạn mức cao nhất | The government put a [[ceiling]] on fuel prices. | Chính phủ đặt mức trần cho giá nhiên liệu.
+certain | adj | chắc chắn | We are [[certain]] that the project will succeed. | Chúng tôi chắc chắn dự án sẽ thành công.
+certificate | n | giấy chứng nhận | Applicants must submit a birth [[certificate]]. | Ứng viên phải nộp giấy khai sinh.
++a qualifying certificate | giấy chứng nhận tiêu chuẩn
++a certificate of registration | giấy chứng nhận đăng kí
++an insurance certificate | giấy chứng nhận bảo hiểm
++a certificate of deposit | giấy chứng nhận gửi tiền
+certify | v | chứng nhận, cấp giấy chứng nhận | The inspector will [[certify]] that the building is safe. | Thanh tra sẽ chứng nhận tòa nhà an toàn.
+chair | n | chức chủ tịch | Ms. Kim will take the [[chair]] at tomorrow's meeting. | Bà Kim sẽ làm chủ tọa cuộc họp ngày mai.
+chair | v | đề cử làm chủ tịch, làm chủ tọa trong buổi họp
+chance | n | cơ hội, sự tình cờ | This is a great [[chance]] to meet new clients. | Đây là cơ hội tuyệt vời để gặp khách hàng mới.
+chance | v | liều, tình cờ, ngẫu nhiên
+change | v | thay đổi | The airline had to [[change]] its flight schedule. | Hãng bay phải thay đổi lịch bay.
+change | n | sự biến đổi
+channel | n | nguồn | The company uses social media as a sales [[channel]]. | Công ty dùng mạng xã hội làm kênh bán hàng.
+channel | v | chuyển, hướng vào
+charge | n | phí, chịu trách nhiệm | There is no [[charge]] for delivery on orders over $50. | Miễn phí giao hàng cho đơn trên 50 đô la.
+charge | v | tính giá, trao nhiệm vụ
++charges collect | phí trả khi đến nơi
++charges forward | phí trả sau
++charges prepaid | chi phí đã trả trước
+charter | n | đặc quyền, điều lệ | The company received its [[charter]] last year. | Công ty nhận giấy phép thành lập vào năm ngoái.
+charter | v | thuê mướn (tàu, máy bay)
+chase | v | săn đuổi | Debt collectors [[chase]] overdue payments. | Nhân viên thu nợ đeo bám các khoản thanh toán quá hạn.
+cheap | adj | rẻ | Flights are usually [[cheap]] in the off season. | Vé máy bay thường rẻ vào mùa thấp điểm.
+cheat | n | trò lừa đảo, lừa bịp | Anyone who tries to [[cheat]] on the exam will be disqualified. | Ai gian lận trong kỳ thi sẽ bị loại.
+cheat | v | lừa bịp
+check | v | dừng lại, ngăn chặn | Please [[check]] the figures before sending the report. | Vui lòng kiểm tra số liệu trước khi gửi báo cáo.
+check | n | séc
+chief | adj | trọng yếu, chủ yếu, chính | Her [[chief]] responsibility is managing the budget. | Trách nhiệm chính của cô ấy là quản lý ngân sách.
+choice | n | sự lựa chọn | Customers have a wide [[choice]] of colors. | Khách hàng có nhiều lựa chọn màu sắc.
+choose | v | lựa chọn | You may [[choose]] between two payment plans. | Bạn có thể chọn giữa hai phương thức thanh toán.
+chronic | adj | thâm căn, thường xuyên, kinh niên | The company suffers from [[chronic]] staff shortages. | Công ty chịu tình trạng thiếu nhân sự kéo dài.
+circulate | v | lưu thông, lưu hành | Please [[circulate]] the memo to all staff. | Vui lòng chuyển bản ghi nhớ đến toàn thể nhân viên.
+circulation | n | lưu thông, luân chuyển, tuần hoàn | The magazine has a [[circulation]] of 50,000 copies. | Tạp chí có lượng phát hành 50.000 bản.
+claim | v | đòi yêu sách, quyền yêu sách | You can [[claim]] a refund within thirty days. | Bạn có thể yêu cầu hoàn tiền trong vòng ba mươi ngày.
+claim | n | sự đòi hỏi, yêu sách
+clarify | v | làm cho sáng sủa, dễ hiểu | Could you [[clarify]] the terms of the agreement? | Bạn có thể làm rõ các điều khoản của thỏa thuận không?
+class | n | loại, hạng | Passengers in business [[class]] may board first. | Hành khách hạng thương gia được lên máy bay trước.
++first class | hạng nhất
++economy class | giá thấp, hạng thông dụng
+classification | n | sự phân loại hàng hóa | The [[classification]] of goods affects the import tax. | Việc phân loại hàng hóa ảnh hưởng đến thuế nhập khẩu.
+classify | v | phân loại | We [[classify]] our customers by region. | Chúng tôi phân loại khách hàng theo khu vực.
+clause | n | điều khoản trong hợp đồng | Please read the [[clause]] about termination carefully. | Vui lòng đọc kỹ điều khoản về chấm dứt hợp đồng.
+clear | adj | thoát khỏi, thông trống | The instructions were [[clear]] and easy to follow. | Hướng dẫn rõ ràng và dễ làm theo.
+clear | v | thanh toán, bản tống, trả hết nợ
+clearance | n | sự thanh toán | Customs [[clearance]] may take up to two days. | Thông quan có thể mất đến hai ngày.
+clerk | n | thư ký | The desk [[clerk]] handed me my room key. | Nhân viên lễ tân đưa tôi chìa khóa phòng.
+client | n | khách hàng | The [[client]] requested a revised proposal. | Khách hàng yêu cầu bản đề xuất đã chỉnh sửa.
+climb | v | leo cao | Share prices continued to [[climb]] this week. | Giá cổ phiếu tiếp tục leo cao trong tuần này.
+close | adj | gần | The store will [[close]] early on Sunday. | Cửa hàng sẽ đóng cửa sớm vào Chủ nhật.
+close | n | phút chót, giá cuối cùng
+close | v | đóng, kết thúc
+code | n | quy tắc | Employees must follow the company's [[code]] of conduct. | Nhân viên phải tuân theo quy tắc ứng xử của công ty.
+coincide | v | trùng khớp | The sale will [[coincide]] with the grand opening. | Đợt giảm giá sẽ trùng với lễ khai trương.
+
+# ===== Trang 226 =====
+collaborate | v | cộng tác | Our team will [[collaborate]] with the design department. | Nhóm của chúng tôi sẽ cộng tác với phòng thiết kế.
+collaboration | n | sự cộng tác | The product is the result of close [[collaboration]]. | Sản phẩm là kết quả của sự hợp tác chặt chẽ.
+collapse | v | sụp đổ | Many small banks began to [[collapse]] during the crisis. | Nhiều ngân hàng nhỏ bắt đầu sụp đổ trong cuộc khủng hoảng.
+collapse | n | sự suy sụp, sự sụt giá, sự tuyệt vọng
+collect | v | thu gom | Volunteers will [[collect]] donations on Saturday. | Tình nguyện viên sẽ thu quyên góp vào thứ Bảy.
+combine | v | kết hợp | The two firms plan to [[combine]] their sales teams. | Hai công ty dự định kết hợp các đội bán hàng.
+combination | n | sự phối hợp | A [[combination]] of factors led to the loss. | Sự kết hợp của nhiều yếu tố dẫn đến khoản lỗ.
+command | n | sự chỉ huy | She has a good [[command]] of English. | Cô ấy sử dụng tiếng Anh rất giỏi.
+command | v | chỉ huy
+commence | v | khởi đầu, trúng tuyển | The construction work will [[commence]] in May. | Công việc xây dựng sẽ bắt đầu vào tháng Năm.
+comment | v | phê bình, chú thích | Please [[comment]] on the draft before Friday. | Vui lòng góp ý cho bản nháp trước thứ Sáu.
+comment | n | sự bình luận
+commerce | n | thương mại, giao thiệp kinh doanh | The city is a center of international [[commerce]]. | Thành phố là trung tâm thương mại quốc tế.
+commercial | adj | thuộc về mậu dịch | This building is zoned for [[commercial]] use. | Tòa nhà này được quy hoạch cho mục đích thương mại.
+commercialize | v | thương nghiệp hoá | The firm hopes to [[commercialize]] the invention soon. | Công ty hy vọng sớm thương mại hóa phát minh.
+commission | n | tiền hoa hồng | Sales staff earn a [[commission]] on every contract. | Nhân viên bán hàng nhận hoa hồng trên mỗi hợp đồng.
++the European commission | Ủy ban Châu Âu
+commit | v | giao phó, cam kết | We [[commit]] to delivering your order on time. | Chúng tôi cam kết giao đơn hàng của bạn đúng hạn.
+commitment | n | giao kết, ràng buộc | Her [[commitment]] to quality impressed the board. | Sự tận tâm với chất lượng của cô ấy gây ấn tượng với hội đồng.
+commodity | n | hàng hoá | Oil is an important [[commodity]] on the world market. | Dầu mỏ là hàng hóa quan trọng trên thị trường thế giới.
++commodity broker | người môi giới hàng hóa
++commodity market | thị trường hàng hóa và nguyên liệu
+communicate | v | truyền đạt, giao thiệp | Managers should [[communicate]] clearly with their teams. | Quản lý nên giao tiếp rõ ràng với đội của mình.
+communication | n | sự liên lạc | Good [[communication]] is essential in any team. | Giao tiếp tốt là điều thiết yếu trong mọi nhóm.
++business communication | sự truyền thông thương mại
+company | n | công ty | The [[company]] was founded in 1995. | Công ty được thành lập vào năm 1995.
+comparable | adj | có thể so sánh | The two models are [[comparable]] in price. | Hai mẫu này có giá tương đương nhau.
+compliment | v | khen ngợi, ca tụng | The manager wanted to [[compliment]] the team on its hard work. | Quản lý muốn khen ngợi đội vì sự chăm chỉ.
+complimentary | adj | khen tặng, biếu | Guests receive a [[complimentary]] breakfast. | Khách được tặng bữa sáng miễn phí.
+comply | v | đồng ý làm theo, tuân theo | All vehicles must [[comply]] with safety standards. | Mọi phương tiện phải tuân thủ tiêu chuẩn an toàn.
+component | n | thành phần, phần hợp thành | Each [[component]] is tested before assembly. | Mỗi linh kiện được kiểm tra trước khi lắp ráp.
+compose | v | giải quyết, dàn xếp | The assistant will [[compose]] a reply to the complaint. | Trợ lý sẽ soạn thư trả lời khiếu nại.
+composition | n | sự hợp thành | The [[composition]] of the committee changed last year. | Thành phần của ủy ban đã thay đổi năm ngoái.
+compound | adj | hợp chất | The report describes a new [[compound]] used in paints. | Báo cáo mô tả một hợp chất mới dùng trong sơn.
+comprehensive | adj | toàn diện | We offer a [[comprehensive]] insurance plan. | Chúng tôi cung cấp gói bảo hiểm toàn diện.
+comprise | v | bao gồm | The team will [[comprise]] five engineers and two designers. | Đội sẽ gồm năm kỹ sư và hai nhà thiết kế.
+compromise | v | dẫn xếp, thỏa hiệp | Both sides must [[compromise]] to reach a deal. | Hai bên phải thỏa hiệp để đạt thỏa thuận.
+compromise | n | sự thỏa hiệp, hợp đồng
+compute | v | tính toán | The software will [[compute]] the total automatically. | Phần mềm sẽ tự động tính tổng.
+computer | n | máy tính | Each employee has a [[computer]] on the desk. | Mỗi nhân viên có một máy tính trên bàn.
+computerize | v | máy tính hoá | The bank plans to [[computerize]] its records. | Ngân hàng dự định tin học hóa hồ sơ.
+conceal | v | giấu, che đậy | The company tried to [[conceal]] its losses. | Công ty cố che giấu các khoản lỗ.
+concede | v | thừa nhận, cho rằng | The manager had to [[concede]] that the deadline was unrealistic. | Quản lý phải thừa nhận thời hạn không thực tế.
+concern | v | liên quan, quan tâm | We share your [[concern]] about the delay. | Chúng tôi cũng lo ngại như bạn về sự chậm trễ.
+concern | n | sự quan tâm, sự dính líu
+concerned | adj | liên quan | We are [[concerned]] about rising costs. | Chúng tôi lo ngại về chi phí tăng.
+concerning | prep | liên quan đến; (gây) lo ngại | I am writing [[concerning]] your recent order. | Tôi viết thư này liên quan đến đơn hàng gần đây của bạn.
+concession | n | sự nhượng bộ | The union won a major [[concession]] on wages. | Công đoàn giành được nhượng bộ lớn về tiền lương.
+conciliation | n | cuộc hoà giải | The dispute was settled through [[conciliation]]. | Tranh chấp được giải quyết bằng hòa giải.
+conclude | v | kết luận, dàn xếp | We [[conclude]] that the campaign was a success. | Chúng tôi kết luận chiến dịch đã thành công.
+conclusion | n | cuối cùng, quyết định | The report reached a clear [[conclusion]]. | Báo cáo đưa ra kết luận rõ ràng.
+conclusive | adj | quyết định | There is no [[conclusive]] evidence yet. | Hiện chưa có bằng chứng thuyết phục.
+concrete | adj | cụ thể | We need a [[concrete]] plan, not just ideas. | Chúng ta cần kế hoạch cụ thể, không chỉ ý tưởng.
+condition | n | điều kiện | The equipment is in good [[condition]]. | Thiết bị đang trong tình trạng tốt.
+conditional | adj | phụ thuộc, có điều kiện | The offer is [[conditional]] on a background check. | Lời mời làm việc có điều kiện là phải qua kiểm tra lý lịch.
+conduce | v | mang lại, góp phần sinh ra | Good lighting can [[conduce]] to better productivity. | Ánh sáng tốt có thể góp phần nâng cao năng suất.
+conductive | adj | dẫn, truyền | Copper is highly [[conductive]]. | Đồng dẫn điện rất tốt.
+
+# ===== Trang 227 =====
+conduct | v | chỉ đạo, điều khiển | The firm will [[conduct]] a survey next month. | Công ty sẽ tiến hành khảo sát vào tháng sau.
+conduct | n | sự hướng dẫn
+conference | n | hiệp hội, sự bàn bạc | The annual [[conference]] will be held in Seoul. | Hội nghị thường niên sẽ được tổ chức ở Seoul.
++in conference with someone | hội ý với
+confidence | n | độ tin cậy | Customers have [[confidence]] in our brand. | Khách hàng tin tưởng thương hiệu của chúng tôi.
+confident | adj | tin chắc, chắc chắn | I am [[confident]] that we will meet the deadline. | Tôi tin chắc chúng ta sẽ kịp thời hạn.
+confidential | adj | kín, bí mật | All client files are strictly [[confidential]]. | Mọi hồ sơ khách hàng đều tuyệt đối bảo mật.
+confirm | v | xác nhận | Please [[confirm]] your reservation by e-mail. | Vui lòng xác nhận đặt chỗ qua email.
+confirmation | n | sự phê chuẩn, chứng thực | You will receive a [[confirmation]] number shortly. | Bạn sẽ sớm nhận được mã xác nhận.
+conflict | v | mâu thuẫn | The two meetings [[conflict]] with each other. | Hai cuộc họp bị trùng giờ với nhau.
+conflict | n | sự mâu thuẫn
+conform | v | tuân theo | All products must [[conform]] to international standards. | Mọi sản phẩm phải tuân theo tiêu chuẩn quốc tế.
+conformity | n | sự phù hợp | The [[conformity]] of the goods with the order was checked. | Sự phù hợp của hàng hóa với đơn đặt hàng đã được kiểm tra.
+congestion | n | sự ứ lại, quá tải | Traffic [[congestion]] delayed the delivery. | Kẹt xe làm chậm việc giao hàng.
+conglomerate | n | khối kết; sự kết hợp | The [[conglomerate]] owns several hotels and airlines. | Tập đoàn sở hữu nhiều khách sạn và hãng bay.
+congratulate | v | chúc mừng, khen ngợi | I would like to [[congratulate]] you on your promotion. | Tôi xin chúc mừng bạn được thăng chức.
+congratulation | n | lời chúc mừng, khen ngợi | She received a letter of [[congratulation]] from the president. | Cô ấy nhận được thư chúc mừng từ chủ tịch.
+conjunction | n | sự kết hợp | The two firms worked in [[conjunction]] with each other. | Hai công ty làm việc phối hợp với nhau.
+connect | v | liên hệ | Please [[connect]] the printer to the network. | Vui lòng kết nối máy in với mạng.
+connection | n | sự liên hệ | We could not establish a [[connection]] to the server. | Chúng tôi không thể kết nối đến máy chủ.
+consent | v | đồng ý, bằng lòng | Written [[consent]] is required for all participants. | Tất cả người tham gia phải có văn bản đồng ý.
+consent | n | sự bằng lòng
+consequence | n | kết quả, tầm quan trọng | Ignoring the warning had a serious [[consequence]]. | Phớt lờ cảnh báo gây hậu quả nghiêm trọng.
+conservative | adj | thận trọng | The company made a [[conservative]] estimate of its profits. | Công ty đưa ra ước tính lợi nhuận thận trọng.
+consider | v | xem xét | We will [[consider]] all applications carefully. | Chúng tôi sẽ xem xét kỹ mọi hồ sơ.
+considerable | adj | đáng kể | The project required a [[considerable]] amount of time. | Dự án đòi hỏi một lượng thời gian đáng kể.
+consideration | n | sự cân nhắc | Thank you for your [[consideration]]. | Cảm ơn bạn đã xem xét.
+considering | prep | suy cho cùng | [[Considering]] the cost, the plan seems reasonable. | Xét về chi phí, kế hoạch có vẻ hợp lý.
+consign | v | gửi | We will [[consign]] the goods to your warehouse. | Chúng tôi sẽ gửi hàng đến kho của bạn.
+consignee | n | người nhận hàng | The [[consignee]] must sign for the package. | Người nhận hàng phải ký nhận kiện hàng.
+consignment | n | việc gửi hàng | A large [[consignment]] of rice arrived at the port. | Một lô gạo lớn đã đến cảng.
+consignor | n | người gửi hàng | The [[consignor]] is responsible for packaging. | Người gửi hàng chịu trách nhiệm đóng gói.
+consist | v | bao gồm | The course will [[consist]] of ten lessons. | Khóa học sẽ gồm mười bài.
+consistent | adj | chắc, kiên định | The quality of their service is [[consistent]]. | Chất lượng dịch vụ của họ rất ổn định.
+consolidate | v | làm chắc, củng cố, hợp nhất | The company wants to [[consolidate]] its offices into one building. | Công ty muốn hợp nhất các văn phòng vào một tòa nhà.
+consolidation | n | sự hợp nhất | The [[consolidation]] of the two banks created a giant firm. | Việc hợp nhất hai ngân hàng tạo nên một công ty khổng lồ.
+constitute | v | thiết lập, tạo thành, ủy nhiệm | These changes [[constitute]] a major shift in policy. | Những thay đổi này tạo nên bước chuyển lớn trong chính sách.
+construct | v | xây dựng | The firm will [[construct]] a new bridge over the river. | Công ty sẽ xây một cây cầu mới bắc qua sông.
+construction | n | sự xây dựng | The [[construction]] of the stadium will take two years. | Việc xây sân vận động sẽ mất hai năm.
+constructive | adj | có tính cách xây dựng | We welcome [[constructive]] feedback. | Chúng tôi hoan nghênh phản hồi mang tính xây dựng.
+construe | v | hiểu, phân tích | Please do not [[construe]] his silence as agreement. | Đừng hiểu sự im lặng của anh ấy là đồng ý.
+consult | v | thăm dò, tham khảo ý kiến | You should [[consult]] a lawyer before signing. | Bạn nên tham khảo luật sư trước khi ký.
+consultant | n | tư vấn viên | The [[consultant]] suggested several ways to cut costs. | Chuyên gia tư vấn đề xuất vài cách cắt giảm chi phí.
++a firm of management consultants | công ty cố vấn nghiệp vụ
+consultation | n | sự cố vấn | A free [[consultation]] is available by appointment. | Có thể tư vấn miễn phí khi hẹn trước.
+consume | v | tiêu thụ | The factory will [[consume]] less energy after the upgrade. | Nhà máy sẽ tiêu thụ ít năng lượng hơn sau khi nâng cấp.
+consumer | n | người tiêu dùng | [[Consumer]] confidence rose last month. | Niềm tin người tiêu dùng đã tăng vào tháng trước.
++consumer council | ủy ban bảo vệ lợi ích người tiêu dùng
++consumer durables | hàng xài bền
++consumer goods | hàng tiêu dùng
+consumption | n | sự tiêu thụ | Energy [[consumption]] has fallen by ten percent. | Mức tiêu thụ năng lượng đã giảm mười phần trăm.
+contact | v | liên hệ | Please [[contact]] customer service for assistance. | Vui lòng liên hệ bộ phận chăm sóc khách hàng để được hỗ trợ.
+contact | n | sự liên hệ
+container | n | thùng chứa, công te nơ | The goods were shipped in a large [[container]]. | Hàng được vận chuyển trong một container lớn.
+content | n | sức chứa, nội dung | The [[content]] of the package was damaged. | Nội dung bên trong kiện hàng bị hư hỏng.
+continue | v | tiếp tục | The sale will [[continue]] until the end of the month. | Đợt giảm giá sẽ tiếp tục đến hết tháng.
+contract | n | hợp đồng | Both parties signed the [[contract]] on Friday. | Hai bên đã ký hợp đồng vào thứ Sáu.
+contract | v | giao kèo
++contract terms | điều kiện hợp đồng
++a contract of carriage | hợp đồng chuyên chở
++to accept a contract | chấp nhận hợp đồng
+
+# ===== Trang 228 =====
++to annul a contract | huỷ bỏ hợp đồng
++to breach a contract | vi phạm hợp đồng
++to cancel a contract | hủy hợp đồng
++to execute (carry out, fulfill, perform) a contract | thực thi hợp đồng
+contraction | n | sự thu hẹp | The [[contraction]] of the economy worried investors. | Sự thu hẹp của nền kinh tế khiến nhà đầu tư lo lắng.
+contractor | n | nhà thầu, người kí hợp đồng | The [[contractor]] completed the repairs ahead of schedule. | Nhà thầu đã hoàn tất sửa chữa trước thời hạn.
+contradiction | n | mâu thuẫn | There is a [[contradiction]] between the two reports. | Có sự mâu thuẫn giữa hai báo cáo.
+contrary | adj | trái ngược | The results were [[contrary]] to what we expected. | Kết quả trái ngược với những gì chúng tôi mong đợi.
+contribute | v | góp phần | Every member is encouraged to [[contribute]] ideas. | Mọi thành viên được khuyến khích đóng góp ý tưởng.
+contribution | n | phần đóng góp | Her [[contribution]] to the project was significant. | Đóng góp của cô ấy cho dự án rất đáng kể.
+control | v | điều khiển, kiểm soát | The new system helps us [[control]] costs. | Hệ thống mới giúp chúng tôi kiểm soát chi phí.
+control | n | sự điều khiển, kiểm soát
+convene | v | họp | The board will [[convene]] on Tuesday morning. | Hội đồng sẽ họp vào sáng thứ Ba.
+convenience | n | sự tiện lợi | For your [[convenience]], we offer free parking. | Để thuận tiện cho bạn, chúng tôi cung cấp chỗ đậu xe miễn phí.
+convenient | adj | thuận tiện | Is Thursday [[convenient]] for you? | Thứ Năm có thuận tiện cho bạn không?
+convention | n | tục lệ, quy ước | The annual sales [[convention]] attracts thousands of people. | Hội nghị bán hàng thường niên thu hút hàng nghìn người.
+conventional | adj | theo quy ước | They prefer [[conventional]] marketing methods. | Họ thích các phương pháp tiếp thị truyền thống.
+conversion | n | sự chuyển đổi | The [[conversion]] of the warehouse into offices took six months. | Việc cải tạo nhà kho thành văn phòng mất sáu tháng.
+convert | v | biến đổi | You can [[convert]] the file into a PDF. | Bạn có thể chuyển tập tin sang định dạng PDF.
+convey | v | chuyên chở | The letter should [[convey]] our sincere thanks. | Bức thư nên truyền đạt lời cảm ơn chân thành của chúng tôi.
+conveyance | n | sự chuyên chở | The [[conveyance]] of goods by sea is cheaper. | Vận chuyển hàng bằng đường biển rẻ hơn.
+convince | v | thuyết phục, bảo đảm | We could not [[convince]] the client to sign. | Chúng tôi không thể thuyết phục khách hàng ký.
+cooperate | v | hợp tác | We hope the two departments will [[cooperate]] closely. | Chúng tôi hy vọng hai phòng ban sẽ hợp tác chặt chẽ.
+cooperation | n | sự hợp tác | Thank you for your [[cooperation]]. | Cảm ơn sự hợp tác của bạn.
+cooperative | adj | hợp tác, tập thể | The staff were very [[cooperative]] during the inspection. | Nhân viên rất hợp tác trong đợt kiểm tra.
+coordinate | v | điều phối, sắp xếp | She will [[coordinate]] the schedules of all speakers. | Cô ấy sẽ điều phối lịch của tất cả diễn giả.
+co-partner | n | đối tác
+cope | v | đối phó, đương đầu | Employees must learn to [[cope]] with stress. | Nhân viên cần học cách đối phó với căng thẳng.
+copy | n | bản sao | Please make a [[copy]] of this document. | Vui lòng sao một bản tài liệu này.
+copy | v | chép lại
+copyright | n | bản quyền | The [[copyright]] belongs to the author. | Bản quyền thuộc về tác giả.
+corporate | adj | thuộc đoàn thể | The [[corporate]] headquarters is in Chicago. | Trụ sở công ty đặt tại Chicago.
+corporation | n | đoàn thể | She works for a multinational [[corporation]]. | Cô ấy làm việc cho một tập đoàn đa quốc gia.
+correct | adj | đúng; chính xác | Please make sure the address is [[correct]]. | Vui lòng đảm bảo địa chỉ chính xác.
+correct | v | sửa chữa, khiển trách
+correspond | v | trao đổi thư từ | The dates on the two forms do not [[correspond]]. | Ngày tháng trên hai mẫu đơn không khớp nhau.
+correspondence | n | quan hệ thư từ | All [[correspondence]] should be sent to the head office. | Mọi thư từ nên gửi về văn phòng chính.
+correspondent | n | thông tín viên | The [[correspondent]] reported live from Tokyo. | Phóng viên đưa tin trực tiếp từ Tokyo.
+cost | n | giá, chi phí | The [[cost]] of raw materials has risen sharply. | Chi phí nguyên liệu thô đã tăng mạnh.
+cost | v | trị giá, phải trả, làm mất
++fixed (variable) costs | giá niêm yết, chi phí cố định
++labor costs | chi phí nhân công
++handling and freight costs | phí vận chuyển
++the cost price | giá vốn, giá sỉ
++the cost of sales | phí tồn bán hàng
+costly | adj | đắt giá | A mistake in the contract could be [[costly]]. | Một sai sót trong hợp đồng có thể gây tốn kém.
+count | v | tính, có giá trị | Every vote will [[count]]. | Mỗi lá phiếu đều có giá trị.
+counter | n | quầy thu tiền | Please pick up your order at the [[counter]]. | Vui lòng nhận đơn hàng tại quầy.
+counter | v | phản đối
+counterfeit | n | giả mạo | Police seized a large number of [[counterfeit]] goods. | Cảnh sát thu giữ nhiều hàng giả.
+counterfeit | v | làm giả
+counterfoil | n | cùi (biên lai, hoá đơn, chi phiếu, vé) | Keep the [[counterfoil]] as proof of purchase. | Hãy giữ cuống biên lai làm bằng chứng mua hàng.
+countermand | v | hủy bỏ | The manager decided to [[countermand]] the earlier order. | Quản lý quyết định hủy lệnh trước đó.
+counteroffer | n | hoàn giá chào | The seller made a [[counteroffer]] of $90,000. | Người bán đưa ra mức giá phản hồi 90.000 đô la.
+counterpart | n | bản sao, người có cùng địa vị | The manager met his [[counterpart]] from the Tokyo office. | Quản lý đã gặp người đồng cấp từ văn phòng Tokyo.
+countersign | v | tiếp kí, phê chuẩn | Two directors must [[countersign]] each check. | Hai giám đốc phải đồng ký mỗi tấm séc.
+course | n | tiến trình | The [[course]] of the negotiations changed after the break. | Diễn biến đàm phán đã thay đổi sau giờ nghỉ.
+covenant | v | kí kết, giao kèo | The two sides agreed to [[covenant]] to protect the site. | Hai bên đồng ý cam kết bảo vệ khu vực này.
+covenant | n | hợp đồng giao kèo
+cover | n | bề ngoài, vỏ bọc | Insurance will [[cover]] the cost of repairs. | Bảo hiểm sẽ chi trả chi phí sửa chữa.
+cover | v | bao bọc, bao gồm
+coverage | n | tin tức được đưa ra, vùng tác dụng | The policy provides full [[coverage]] for medical expenses. | Hợp đồng bảo hiểm bao trả toàn bộ chi phí y tế.
+covering | prep | bao gồm | Please attach a [[covering]] letter to your application. | Vui lòng đính kèm thư xin việc vào hồ sơ.
+
+# ===== Trang 229 =====
+crash | n | hư hỏng, đổ vỡ | A computer [[crash]] caused the loss of important data. | Sự cố máy tính làm mất dữ liệu quan trọng.
+crash | v | phá sản
+create | v | tạo ra | The firm plans to [[create]] 200 new jobs. | Công ty dự định tạo ra 200 việc làm mới.
+creation | n | sự sáng tạo | The [[creation]] of the new department was announced. | Việc thành lập bộ phận mới đã được thông báo.
+credit | v | công nhận | We can offer you [[credit]] for up to ninety days. | Chúng tôi có thể cho bạn trả chậm tới chín mươi ngày.
+credit | n | lòng tin, uy tín, tín dụng
++a letter of credit | thư tín dụng
++an extended credit | tín dụng kéo dài
++an interest free credit | tín dụng không lãi
++a long (short) credit | tín dụng dài hạn, ngắn hạn
++an open credit | tín dụng không cần bảo đảm
+crisis | n | khủng hoảng | The company overcame a serious financial [[crisis]]. | Công ty đã vượt qua cuộc khủng hoảng tài chính nghiêm trọng.
+criticize | v | chỉ trích | Customers often [[criticize]] long waiting times. | Khách hàng thường chỉ trích thời gian chờ lâu.
+currency | n | tiền tệ, lưu hành | You can exchange your [[currency]] at the airport. | Bạn có thể đổi tiền tại sân bay.
++soft (hard) currency | ngoại tệ yếu
++convertible currency | tiền tệ hoán đổi
++currency appreciation (depreciation) | sự lên giá của đồng tiền
++to change US dollars into Chinese currency | đổi đồng đô la sang tiền tệ Trung Quốc
+current | adj | hiện hành, phổ biến | The [[current]] exchange rate is favorable. | Tỷ giá hiện tại đang thuận lợi.
++current account | tài khoản vãng lai
++current assets | tài sản lưu động
++current capital | vốn lưu thông
+curtail | v | cắt bớt | The firm had to [[curtail]] its travel spending. | Công ty phải cắt giảm chi phí đi lại.
+custom | n | phong tục, thói quen, mối khách quen | It is the [[custom]] to exchange business cards at the start of a meeting. | Theo thông lệ, người ta trao danh thiếp khi bắt đầu cuộc họp.
+customer | n | bên mua | Every [[customer]] receives a free gift. | Mỗi khách hàng đều nhận một món quà miễn phí.
+customs | n | hải quan, thuế hải quan | Please declare all items at [[customs]]. | Vui lòng khai báo mọi hàng hóa tại hải quan.
+cut | v | cắt giảm | We plan to [[cut]] costs by fifteen percent. | Chúng tôi dự định cắt giảm chi phí mười lăm phần trăm.
+daily | adj | thường nhật | The company publishes a [[daily]] newsletter. | Công ty phát hành bản tin hằng ngày.
+damage | n | tổn thất | The storm caused serious [[damage]] to the warehouse. | Cơn bão gây thiệt hại nghiêm trọng cho nhà kho.
+damage | v | làm hư hại
+damp | v | làm nản | Bad weather may [[damp]] enthusiasm for the outdoor event. | Thời tiết xấu có thể làm giảm hứng thú với sự kiện ngoài trời.
+danger | n | mối đe dọa | Warning signs alert workers to the [[danger]]. | Biển cảnh báo giúp công nhân nhận biết mối nguy hiểm.
+data | n | dữ liệu | Please back up all [[data]] before the upgrade. | Vui lòng sao lưu toàn bộ dữ liệu trước khi nâng cấp.
+date | n | ngày tháng, thời hạn | Please write today's [[date]] at the top of the form. | Vui lòng ghi ngày hôm nay ở đầu mẫu đơn.
+date | v | đề ngày tháng
+deadline | n | thời hạn | The [[deadline]] for applications is June 1. | Hạn nộp hồ sơ là ngày 1 tháng Sáu.
+deadlock | n | sự đình trệ, bế tắc | Negotiations reached a [[deadlock]]. | Cuộc đàm phán rơi vào bế tắc.
+deal | n | sự giao dịch, cách đối xử | We closed the [[deal]] yesterday. | Chúng tôi đã chốt thương vụ hôm qua.
+deal | v | giao dịch
++deal with | giao dịch với ai
+dealer | n | người buôn, thương gia | An authorized [[dealer]] will repair your vehicle. | Một đại lý được ủy quyền sẽ sửa xe cho bạn.
+dealings | n | các quan hệ làm ăn | We have had friendly business [[dealings]] with them for years. | Chúng tôi đã có quan hệ làm ăn thân thiện với họ nhiều năm.
+dear | adj | đắt đỏ | Fresh fruit is very [[dear]] in winter. | Trái cây tươi rất đắt vào mùa đông.
+debit | v | ghi nợ | The bank will [[debit]] your account on the first of the month. | Ngân hàng sẽ trừ tiền tài khoản của bạn vào ngày mùng một.
+debit | n | khoản nợ, bên nợ
+debt | n | nợ | The company is working to pay off its [[debt]]. | Công ty đang nỗ lực trả hết nợ.
++bad debts | món nợ không có khả năng hoàn lại
++current debts | nợ ngắn hạn
++debts due | nợ phải trả
++foreign debts | nợ nước ngoài
++national debts | nợ quốc gia
+decide | v | quyết định | We will [[decide]] on the new location next week. | Chúng tôi sẽ quyết định địa điểm mới vào tuần sau.
+decision | n | quyết định | The board will announce its [[decision]] today. | Hội đồng sẽ công bố quyết định hôm nay.
+declaration | n | thông báo viết, tờ khai | Complete the customs [[declaration]] form before landing. | Hãy điền tờ khai hải quan trước khi hạ cánh.
+declare | v | tuyên bố | You must [[declare]] all goods that you bring in. | Bạn phải khai báo mọi hàng hóa mang vào.
+decline | v | từ chối | Sales continue to [[decline]] each quarter. | Doanh số tiếp tục giảm mỗi quý.
+decline | n | sa sút, suy sụp
+decontrol | v | bãi bỏ kiểm soát | The government plans to [[decontrol]] fuel prices. | Chính phủ dự định bỏ kiểm soát giá nhiên liệu.
+decontrol | n | sự bãi bỏ kiểm soát
+decrease | v | giảm (Our sales volume is decreasing.) | Sales volume will [[decrease]] if prices rise. | Doanh số sẽ giảm nếu giá tăng.
+decrease | n | sự giảm sút
+deduct | v | khấu trừ | The company will [[deduct]] tax from your salary. | Công ty sẽ khấu trừ thuế từ lương của bạn.
+deduction | n | sự khấu trừ | A [[deduction]] will be made for missed days. | Sẽ có khoản khấu trừ cho những ngày nghỉ.
+
+# ===== Trang 230 =====
+deed | n | chứng thư | The property [[deed]] is kept in a safe. | Chứng thư bất động sản được cất trong két sắt.
+deem | v | thấy rằng, nghĩ rằng | The committee may [[deem]] the request unnecessary. | Ủy ban có thể cho rằng yêu cầu này là không cần thiết.
+default | n | sự vỡ nợ | The firm is in [[default]] on its loan. | Công ty đang vỡ nợ khoản vay.
+default | v | vỡ nợ
+defeat | v | làm thất bại, tiêu tan | Our rivals hope to [[defeat]] us in the next bid. | Đối thủ hy vọng đánh bại chúng tôi trong lần đấu thầu tới.
+defective | adj | thiếu sót | Please return the [[defective]] item for a refund. | Vui lòng trả lại sản phẩm lỗi để được hoàn tiền.
+defend | v | tự vệ | The lawyer will [[defend]] the company in court. | Luật sư sẽ bào chữa cho công ty trước tòa.
+defer | v | trì hoãn | You may [[defer]] your payment until next month. | Bạn có thể hoãn thanh toán đến tháng sau.
+deficiency | n | sự thiếu hụt | Auditors found a [[deficiency]] in the accounting system. | Kiểm toán viên phát hiện một thiếu sót trong hệ thống kế toán.
+deficit | n | khoản tiền thiếu hụt | The country has a large budget [[deficit]]. | Quốc gia có thâm hụt ngân sách lớn.
++a trade deficit | thâm hụt mậu dịch
+definite | adj | dứt khoát, chắc chắn | We need a [[definite]] answer by Friday. | Chúng tôi cần câu trả lời dứt khoát trước thứ Sáu.
+definitive | adj | cuối cùng, dứt khoát | The report is the [[definitive]] guide to the subject. | Báo cáo là hướng dẫn toàn diện nhất về chủ đề này.
+deflate | v | giảm lạm phát | Weak demand could [[deflate]] prices. | Nhu cầu yếu có thể khiến giá giảm.
+deflation | n | sự giảm lạm phát | The country is struggling with [[deflation]]. | Quốc gia đang vật lộn với giảm phát.
+defray | v | thanh toán | The company will [[defray]] all travel expenses. | Công ty sẽ chi trả toàn bộ chi phí đi lại.
+delay | v | trì trệ | The storm will [[delay]] the shipment. | Cơn bão sẽ làm chậm lô hàng.
+delay | n | sự chậm trễ
+delegate | n | người đại diện | Each country will send a [[delegate]] to the conference. | Mỗi quốc gia sẽ cử một đại biểu đến hội nghị.
+delegate | v | ủy thác, ủy quyền
+deliver | v | giao hàng | We [[deliver]] free of charge within the city. | Chúng tôi giao hàng miễn phí trong thành phố.
+delivery | n | sự giao hàng | Please allow five days for [[delivery]]. | Vui lòng chờ năm ngày để giao hàng.
+demand | v | nhu cầu, yêu cầu | There is strong [[demand]] for our products. | Có nhu cầu mạnh đối với sản phẩm của chúng tôi.
+demand | n | nhu cầu, yêu cầu
++market demand | nhu cầu thị trường
++demand note | giấy bảo nộp tiền
+demanding | adj | khắt khe | It is a [[demanding]] job with long hours. | Đây là công việc khắt khe với giờ làm dài.
+demonstrate | v | chứng minh, giải thích | The salesperson will [[demonstrate]] how the machine works. | Nhân viên bán hàng sẽ trình diễn cách máy hoạt động.
+demonstration | n | sự thuyết minh | A product [[demonstration]] begins at noon. | Buổi giới thiệu sản phẩm bắt đầu lúc trưa.
+demote | v | giáng cấp | The firm may [[demote]] employees who repeatedly fail audits. | Công ty có thể giáng chức nhân viên liên tục không đạt kiểm toán.
+deny | v | từ chối | The company continues to [[deny]] the rumors. | Công ty tiếp tục phủ nhận các tin đồn.
+depart | v | xuất phát | The train will [[depart]] at 8:15. | Chuyến tàu sẽ khởi hành lúc 8:15.
+department | n | phòng, ban (trong công ty) | She works in the accounting [[department]]. | Cô ấy làm việc ở phòng kế toán.
+departure | n | sự xuất phát | Please arrive two hours before your [[departure]]. | Vui lòng đến trước giờ khởi hành hai tiếng.
+depend | v | phụ thuộc | The final price will [[depend]] on the quantity. | Giá cuối cùng sẽ phụ thuộc vào số lượng.
+dependence | n | sự phụ thuộc | The country wants to reduce its [[dependence]] on oil. | Quốc gia muốn giảm sự phụ thuộc vào dầu mỏ.
+dependent | adj | phụ thuộc | Success is [[dependent]] on teamwork. | Thành công phụ thuộc vào tinh thần đồng đội.
+deplete | v | cạn kiệt | Heavy use will [[deplete]] the fund quickly. | Việc sử dụng nhiều sẽ nhanh chóng làm cạn quỹ.
+deposit | v | đặt cọc, kí thác | Please [[deposit]] the check before Friday. | Vui lòng gửi séc vào tài khoản trước thứ Sáu.
+deposit | n | tiền gửi ngân hàng, tiền đặt cọc
++deposit account | tài khoản tiết kiệm
+depositor | n | người gửi | Each [[depositor]] is insured up to $100,000. | Mỗi người gửi tiền được bảo hiểm đến 100.000 đô la.
+depot | n | kho | The goods are stored at the central [[depot]]. | Hàng hóa được lưu giữ tại kho trung tâm.
+depreciate | v | làm giảm giá trị | New cars [[depreciate]] quickly. | Xe mới mất giá nhanh.
+depreciation | n | sự sụt giá | The [[depreciation]] of machinery reduces annual profits. | Sự khấu hao máy móc làm giảm lợi nhuận hằng năm.
++annual depreciation | khấu hao hàng năm
++depreciation of fixed assets | hao mòn tài sản cố định
++depreciation on property | khấu hao tài sản
+depress | v | làm hạ giá | High interest rates can [[depress]] housing prices. | Lãi suất cao có thể làm giảm giá nhà.
+depressed | adj | đáng chán | The [[depressed]] market hurt many retailers. | Thị trường trì trệ gây thiệt hại cho nhiều nhà bán lẻ.
+depression | n | tình trạng suy thoái | The country suffered a long economic [[depression]]. | Quốc gia chịu một cuộc suy thoái kinh tế kéo dài.
+deputize | v | thay mặt | The assistant manager will [[deputize]] for her while she is away. | Phó quản lý sẽ thay mặt cô ấy khi cô vắng mặt.
+deputy | n | người được ủy thác | The [[deputy]] manager will lead the meeting. | Phó quản lý sẽ chủ trì cuộc họp.
+deregulate | v | thả nổi, bãi bỏ điều lệ | The government plans to [[deregulate]] the airline industry. | Chính phủ dự định nới lỏng quy định ngành hàng không.
+deregulation | n | sự thả nổi | The [[deregulation]] of energy markets lowered prices. | Việc bãi bỏ quy định thị trường năng lượng làm giá giảm.
+describe | v | miêu tả | Please [[describe]] your previous work experience. | Vui lòng mô tả kinh nghiệm làm việc trước đây của bạn.
+description | n | bảng miêu tả | Read the job [[description]] carefully. | Hãy đọc kỹ bản mô tả công việc.
+deserve | v | đáng được (coi trọng) | Hard workers [[deserve]] recognition. | Người làm việc chăm chỉ xứng đáng được ghi nhận.
+design | n | thiết kế | The [[design]] of the new logo was approved. | Thiết kế logo mới đã được duyệt.
+design | v | thiết kế
+designate | v | chỉ định, chỉ rõ | The manager will [[designate]] a representative. | Quản lý sẽ chỉ định một người đại diện.
+designated | adj | chỉ định | Smoking is allowed only in [[designated]] areas. | Chỉ được hút thuốc ở khu vực quy định.
+desire | v | ham muốn | Customers [[desire]] fast and reliable service. | Khách hàng mong muốn dịch vụ nhanh và đáng tin cậy.
+desire | n | khao khát

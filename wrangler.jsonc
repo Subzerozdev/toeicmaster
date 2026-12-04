@@ -4,5 +4,13 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "toeicmaster-db",
+      "database_id": "11fe8440-4058-4792-aab6-85117c401171",
+      "migrations_dir": "migrations"
+    }
+  ]
 }
