@@ -184,7 +184,7 @@ app.post("/api/practice", requireUser, async (c) => {
   const b = await c.req.json().catch(() => ({}));
   const part = Number(b.part), total = Number(b.total), correct = Number(b.correct);
   const secs = Number.isFinite(Number(b.secs)) ? Math.max(0, Math.min(86400, Math.round(Number(b.secs)))) : null;
-  if (![5, 6].includes(part) || !Number.isInteger(total) || total < 1 || total > 100 || !Number.isInteger(correct) || correct < 0 || correct > total)
+  if (![5, 6, 7].includes(part) || !Number.isInteger(total) || total < 1 || total > 100 || !Number.isInteger(correct) || correct < 0 || correct > total)
     return c.json({ error: "Dữ liệu không hợp lệ" }, 400);
   await c.env.DB.prepare("INSERT INTO practice_sets (user_id, ts, part, total, correct, secs) VALUES (?, ?, ?, ?, ?, ?)")
     .bind(u.id, Date.now(), part, total, correct, secs).run();

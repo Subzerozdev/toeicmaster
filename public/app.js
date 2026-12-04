@@ -565,9 +565,18 @@ function viewPractice() {
       <label for="p6n">Số đoạn văn</label>
       <select id="p6n"><option value="1">1 đoạn (4 câu)</option><option value="2">2 đoạn (8 câu)</option><option value="4" selected>4 đoạn (16 câu)</option></select>
       <button class="primary big" id="p6go" style="margin-top:1rem">Làm Part 6</button>
+    </div>
+
+    <div class="card">
+      <span class="tag">PART 7</span><h2 style="margin:.2rem 0">Reading Comprehension — đọc hiểu</h2>
+      <p class="muted small">Đề thật: 54 câu với email, thông báo, quảng cáo, bài báo, tin nhắn… Mỗi bài ở đây có câu hỏi chi tiết, suy luận, câu <b>NOT</b> và câu <b>từ vựng trong ngữ cảnh</b> (“từ X gần nghĩa nhất với…”).</p>
+      <label for="p7n">Số bài đọc</label>
+      <select id="p7n"><option value="1">1 bài (3–4 câu)</option><option value="3" selected>3 bài (~11 câu)</option><option value="5">5 bài (~19 câu)</option></select>
+      <button class="primary big" id="p7go" style="margin-top:1rem">Làm Part 7</button>
     </div>`;
   $("#p5go").addEventListener("click", () => startPart5(Number($("#p5n").value), $("#p5s").value));
   $("#p6go").addEventListener("click", () => startPart6(Number($("#p6n").value)));
+  $("#p7go").addEventListener("click", () => startPart7(Number($("#p7n").value)));
 }
 
 // ---------- Part 5 ----------
@@ -732,6 +741,86 @@ function finishPart6(P, total) {
   $("#res").innerHTML = `<div class="card center"><div style="font-size:2.6rem">${pct >= 80 ? "🏆" : pct >= 50 ? "👍" : "💪"}</div>
     <h1 style="margin:.2rem 0">${correct}/${total} câu đúng (${pct}%)</h1>
     <p class="muted">Thời gian: ${fmtSecs(secs)}. Kéo xuống xem đáp án và giải thích từng câu.</p>
+    <div class="row" style="justify-content:center"><button class="primary" id="again">Làm đề khác</button><button id="home">Về trang chủ</button></div></div>`;
+  $("#again").addEventListener("click", () => go("#/practice"));
+  $("#home").addEventListener("click", () => go("#/"));
+  $("#submit").remove();
+  window.scrollTo(0, 0);
+}
+
+// ---------- Part 7 ----------
+async function startPart7(n) {
+  app.innerHTML = '<p class="muted center">Đang tải đề…</p>';
+  let data;
+  try { data = S._p7 ||= await fetch("/part7.json").then((r) => r.json()); }
+  catch (e) { app.innerHTML = `<div class="err">Không tải được đề: ${esc(e.message)}</div>`; return; }
+  const items = shuffle(data.passages).slice(0, n).map((ps) => ({
+    ...ps,
+    q: ps.q.map((q) => { const idx = shuffle(q.o.map((_, i) => i)); return { t: q.t, w: q.w, options: idx.map((i) => q.o[i]), ans: idx.indexOf(q.a), why: q.why, chosen: null }; }),
+  }));
+  viewPart7({ items, t0: Date.now() });
+}
+
+function viewPart7(P) {
+  const total = P.items.reduce((a, ps) => a + ps.q.length, 0);
+  app.innerHTML = `
+    <div class="progress-top"><button class="link" id="quit">✕</button><h1 style="margin:0;font-size:1.2rem;flex:1">Part 7 — Reading</h1>
+      <span class="muted small" id="cnt"></span></div>
+    <div id="res"></div>
+    ${P.items.map((ps, pi) => `
+      <div class="card passage"><span class="tag">${esc(ps.kind)}</span>
+        <div class="phead">${esc(ps.head).replace(/\n/g, "<br>")}</div>
+        <div class="ptext" style="margin-bottom:.4rem">${esc(ps.text).replace(/\n/g, "<br>")}</div>
+        ${ps.q.map((q, qi) => `<div class="pq" data-p="${pi}" data-q="${qi}"><div class="pqn">Câu ${qi + 1}</div>
+          <div style="font-weight:600;margin:.2rem 0 .4rem">${esc(q.t)}</div>
+          <div class="opts">${q.options.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${LETTERS[i]}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
+          <div class="why" hidden></div></div>`).join("")}
+        <div class="why" id="sum${pi}" hidden></div>
+      </div>`).join("")}
+    <button class="primary big" id="submit">Nộp bài</button>`;
+  const answered = () => P.items.reduce((s, ps) => s + ps.q.filter((q) => q.chosen !== null).length, 0);
+  const upd = () => { $("#cnt").textContent = `${answered()}/${total} đã chọn`; };
+  upd();
+  $("#quit").addEventListener("click", () => { if (confirm("Thoát bài làm? Kết quả sẽ không được lưu.")) go("#/practice"); });
+  $$(".pq").forEach((blk) => {
+    const q = P.items[Number(blk.dataset.p)].q[Number(blk.dataset.q)];
+    $$(".opt", blk).forEach((b) => b.addEventListener("click", () => {
+      if (P.done) return;
+      q.chosen = Number(b.dataset.i);
+      $$(".opt", blk).forEach((x) => x.classList.toggle("sel", x === b));
+      upd();
+    }));
+  });
+  $("#submit").addEventListener("click", () => {
+    const blank = total - answered();
+    if (blank && !confirm(`Còn ${blank} câu chưa trả lời. Vẫn nộp bài?`)) return;
+    finishPart7(P, total);
+  });
+}
+
+function finishPart7(P, total) {
+  P.done = true;
+  const secs = Math.round((Date.now() - P.t0) / 1000);
+  let correct = 0; const sync = [];
+  P.items.forEach((ps, pi) => {
+    ps.q.forEach((q, qi) => {
+      const ok = q.chosen === q.ans; if (ok) correct++;
+      const blk = $(`.pq[data-p="${pi}"][data-q="${qi}"]`);
+      $$(".opt", blk).forEach((b, i) => { b.classList.remove("sel"); if (i === q.ans) b.classList.add("right"); else if (i === q.chosen) b.classList.add("wrong"); });
+      $(".opts", blk).classList.add("locked");
+      const why = $(".why", blk);
+      why.innerHTML = `${ok ? "✅" : "❌"} Đáp án: <b>${LETTERS[q.ans]}. ${esc(q.options[q.ans])}</b><br>${esc(q.why)}`;
+      why.hidden = false;
+      const c = q.w && wordMap().get(q.w.toLowerCase());
+      if (c) sync.push({ card: c, correct: ok });
+    });
+    const sum = $("#sum" + pi); sum.innerHTML = `📝 <b>Tóm tắt:</b> ${esc(ps.sum || "")}`; sum.hidden = !ps.sum;
+  });
+  syncPractice(sync, 7, secs, { total, correct });
+  const pct = Math.round((correct / total) * 100);
+  $("#res").innerHTML = `<div class="card center"><div style="font-size:2.6rem">${pct >= 80 ? "🏆" : pct >= 50 ? "👍" : "💪"}</div>
+    <h1 style="margin:.2rem 0">${correct}/${total} câu đúng (${pct}%)</h1>
+    <p class="muted">Thời gian: ${fmtSecs(secs)}. Kéo xuống xem đáp án, giải thích và tóm tắt từng bài.</p>
     <div class="row" style="justify-content:center"><button class="primary" id="again">Làm đề khác</button><button id="home">Về trang chủ</button></div></div>`;
   $("#again").addEventListener("click", () => go("#/practice"));
   $("#home").addEventListener("click", () => go("#/"));
